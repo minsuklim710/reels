@@ -1,0 +1,33 @@
+{
+ "ep_next": 4,
+ "used_seeds": [
+  879,
+  658,
+  294
+ ],
+ "episodes": [
+  {
+   "ep": 1,
+   "seed": 879,
+   "winner": 1,
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/DfopFzcBNFa/"
+  },
+  {
+   "ep": 2,
+   "seed": 658,
+   "winner": 0,
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/Dft0s-ehh4W/"
+  },
+  {
+   "ep": 3,
+   "seed": 294,
+   "winner": 2,
+   "status": "posted",
+   "media_id": "18123086071966349",
+   "posted_kst": "2026-11-28 21:24"
+  }
+ ],
+ "notes": []
+}
