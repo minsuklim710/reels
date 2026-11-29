@@ -1,9 +1,10 @@
 {
- "ep_next": 4,
+ "ep_next": 5,
  "used_seeds": [
   879,
   658,
-  294
+  294,
+  703
  ],
  "episodes": [
   {
@@ -27,7 +28,19 @@
    "status": "posted",
    "media_id": "18123086071966349",
    "posted_kst": "2026-11-28 21:24"
+  },
+  {
+   "ep": 4,
+   "seed": 703,
+   "winner": 0,
+   "status": "ready",
+   "caption": "Yellow leads at 0:16. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #4. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+   "coldopen": false,
+   "video": "media/s2_battle_04_red.mp4",
+   "cover": "media/s2_battle_04_cover.jpg"
   }
  ],
- "notes": []
+ "notes": [
+  "2026-11-29: followers 2, media 29. S2#3 (cold open, ~16h old): 1211 views, reach 1116, skip 44.2%, avg watch 8.9s, 1 like, 0 shares/saves — worse than #1/#2 (36.2/36.5%, ~10.3s). Today: A/B --no-coldopen for #4 (only change)."
+ ]
 }
