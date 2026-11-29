@@ -33,11 +33,13 @@
    "ep": 4,
    "seed": 703,
    "winner": 0,
-   "status": "ready",
+   "status": "posted",
    "caption": "Yellow leads at 0:16. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #4. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
    "coldopen": false,
    "video": "media/s2_battle_04_red.mp4",
-   "cover": "media/s2_battle_04_cover.jpg"
+   "cover": "media/s2_battle_04_cover.jpg",
+   "media_id": "18124496720469643",
+   "posted_kst": "2026-11-29 16:31"
   }
  ],
  "notes": [
