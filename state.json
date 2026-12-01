@@ -1,62 +1,74 @@
 {
-  "ep_next": 6,
-  "used_seeds": [
-    879,
-    658,
-    294,
-    703,
-    193
-  ],
-  "episodes": [
-    {
-      "ep": 1,
-      "seed": 879,
-      "winner": 1,
-      "status": "posted",
-      "permalink": "https://www.instagram.com/reel/DfopFzcBNFa/"
-    },
-    {
-      "ep": 2,
-      "seed": 658,
-      "winner": 0,
-      "status": "posted",
-      "permalink": "https://www.instagram.com/reel/Dft0s-ehh4W/"
-    },
-    {
-      "ep": 3,
-      "seed": 294,
-      "winner": 2,
-      "status": "posted",
-      "media_id": "18123086071966349",
-      "posted_kst": "2026-11-28 21:24"
-    },
-    {
-      "ep": 4,
-      "seed": 703,
-      "winner": 0,
-      "status": "posted",
-      "caption": "Yellow leads at 0:16. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #4. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-      "coldopen": false,
-      "video": "media/s2_battle_04_red.mp4",
-      "cover": "media/s2_battle_04_cover.jpg",
-      "media_id": "18124496720469643",
-      "posted_kst": "2026-11-29 16:31"
-    },
-    {
-      "ep": 5,
-      "seed": 193,
-      "winner": 1,
-      "status": "posted",
-      "coldopen": false,
-      "video": "media/s2_battle_05_blue.mp4",
-      "cover": "media/s2_battle_05_cover.jpg",
-      "caption": "Yellow owns 80% by 0:15. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #5. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-      "media_id": "18124312819947778",
-      "posted_kst": "2026-11-30 16:03"
-    }
-  ],
-  "notes": [
-    "2026-11-29: followers 2, media 29. S2#3 (cold open, ~16h old): 1211 views, reach 1116, skip 44.2%, avg watch 8.9s, 1 like, 0 shares/saves — worse than #1/#2 (36.2/36.5%, ~10.3s). Today: A/B --no-coldopen for #4 (only change).",
-    "2026-11-30: followers 3, media 30. S2#4 (NO cold open, ~22h): 1209 views, reach 1126, skip 37.2%, avg watch 9.4s, 3 likes, 0 shares/saves. S2#3 (cold open, ~41h): 1215 views, skip 44.3%, 8.9s. No-coldopen beat cold open by 7pt skip but only back to S2#1/#2 level (36%), still far from S1 25-30%. Today: keep --no-coldopen (2nd sample to confirm), nothing else changed."
-  ]
+ "ep_next": 7,
+ "used_seeds": [
+  879,
+  658,
+  294,
+  703,
+  193,
+  169
+ ],
+ "episodes": [
+  {
+   "ep": 1,
+   "seed": 879,
+   "winner": 1,
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/DfopFzcBNFa/"
+  },
+  {
+   "ep": 2,
+   "seed": 658,
+   "winner": 0,
+   "status": "posted",
+   "permalink": "https://www.instagram.com/reel/Dft0s-ehh4W/"
+  },
+  {
+   "ep": 3,
+   "seed": 294,
+   "winner": 2,
+   "status": "posted",
+   "media_id": "18123086071966349",
+   "posted_kst": "2026-11-28 21:24"
+  },
+  {
+   "ep": 4,
+   "seed": 703,
+   "winner": 0,
+   "status": "posted",
+   "caption": "Yellow leads at 0:16. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #4. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+   "coldopen": false,
+   "video": "media/s2_battle_04_red.mp4",
+   "cover": "media/s2_battle_04_cover.jpg",
+   "media_id": "18124496720469643",
+   "posted_kst": "2026-11-29 16:31"
+  },
+  {
+   "ep": 5,
+   "seed": 193,
+   "winner": 1,
+   "status": "posted",
+   "coldopen": false,
+   "video": "media/s2_battle_05_blue.mp4",
+   "cover": "media/s2_battle_05_cover.jpg",
+   "caption": "Yellow owns 80% by 0:15. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #5. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+   "media_id": "18124312819947778",
+   "posted_kst": "2026-11-30 16:03"
+  },
+  {
+   "ep": 6,
+   "seed": 169,
+   "winner": 2,
+   "status": "ready",
+   "coldopen": false,
+   "video": "media/s2_battle_06_yellow.mp4",
+   "cover": "media/s2_battle_06_cover.jpg",
+   "caption": "Red owns 68% at 0:12. Yellow still has FREEZE. Drop your colour in the comments 👇\n⚔️ Season 2 · Battle #6. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon"
+  }
+ ],
+ "notes": [
+  "2026-11-29: followers 2, media 29. S2#3 (cold open, ~16h old): 1211 views, reach 1116, skip 44.2%, avg watch 8.9s, 1 like, 0 shares/saves — worse than #1/#2 (36.2/36.5%, ~10.3s). Today: A/B --no-coldopen for #4 (only change).",
+  "2026-11-30: followers 3, media 30. S2#4 (NO cold open, ~22h): 1209 views, reach 1126, skip 37.2%, avg watch 9.4s, 3 likes, 0 shares/saves. S2#3 (cold open, ~41h): 1215 views, skip 44.3%, 8.9s. No-coldopen beat cold open by 7pt skip but only back to S2#1/#2 level (36%), still far from S1 25-30%. Today: keep --no-coldopen (2nd sample to confirm), nothing else changed.",
+  "2026-12-01: followers 3, media 31. S2#5 (NO cold open, ~21h): 1889 views, reach 1723, skip 33.8%, avg watch 9.3s, 9 likes, 0 comments/shares/saves. #4 (no CO, ~46h) 1211v/37.1%/9.4s; #3 (CO) 1215v/44.3%/8.9s. No-coldopen beat cold open 2/2 -> now default. Avg watch stuck ~9.3s vs S1 13-16s. Today: one change = caption comment prompt ('Drop your colour in the comments') to test comments (0 across all S2); video format unchanged."
+ ]
 }
