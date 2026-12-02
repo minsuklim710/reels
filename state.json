@@ -76,13 +76,15 @@
    "coldopen": false,
    "video": "media/s2_battle_07_red.mp4",
    "cover": "media/s2_battle_07_cover.jpg",
-   "caption": "Red vs Yellow: 51% to 49% at 0:18. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #7. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon"
+   "caption": "Red vs Yellow: 51% to 49% at 0:18. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #7. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+   "clean_open": 3
   }
  ],
  "notes": [
   "2026-11-29: followers 2, media 29. S2#3 (cold open, ~16h old): 1211 views, reach 1116, skip 44.2%, avg watch 8.9s, 1 like, 0 shares/saves — worse than #1/#2 (36.2/36.5%, ~10.3s). Today: A/B --no-coldopen for #4 (only change).",
   "2026-11-30: followers 3, media 30. S2#4 (NO cold open, ~22h): 1209 views, reach 1126, skip 37.2%, avg watch 9.4s, 3 likes, 0 shares/saves. S2#3 (cold open, ~41h): 1215 views, skip 44.3%, 8.9s. No-coldopen beat cold open by 7pt skip but only back to S2#1/#2 level (36%), still far from S1 25-30%. Today: keep --no-coldopen (2nd sample to confirm), nothing else changed.",
   "2026-12-01: followers 3, media 31. S2#5 (NO cold open, ~21h): 1889 views, reach 1723, skip 33.8%, avg watch 9.3s, 9 likes, 0 comments/shares/saves. #4 (no CO, ~46h) 1211v/37.1%/9.4s; #3 (CO) 1215v/44.3%/8.9s. No-coldopen beat cold open 2/2 -> now default. Avg watch stuck ~9.3s vs S1 13-16s. Today: one change = caption comment prompt ('Drop your colour in the comments') to test comments (0 across all S2); video format unchanged.",
-  "2026-12-02: followers 3, media 32. S2#6 (NO cold open + comment prompt, ~22h): 1469 views, reach 1305, skip 37.0%, avg watch 9.0s, 4 likes, 0 comments/shares/saves. #5 1898v/33.7%/9.3s, #4 1212v/37.2%/9.4s, #3(CO) 1215v/44.3%/8.9s. Comment prompt produced 0 comments -> dropped. Video 26.2s, avg watch ~35% of it; S2 stuck at 34-37% skip / ~9s vs S1 25-30% / 13-16s — allowed levers (caption/colour) cannot close that gap. Today #7: caption back to #5 form (stat hook, no prompt), no cold open, winner red (rotation)."
+  "2026-12-02: followers 3, media 32. S2#6 (NO cold open + comment prompt, ~22h): 1469 views, reach 1305, skip 37.0%, avg watch 9.0s, 4 likes, 0 comments/shares/saves. #5 1898v/33.7%/9.3s, #4 1212v/37.2%/9.4s, #3(CO) 1215v/44.3%/8.9s. Comment prompt produced 0 comments -> dropped. Video 26.2s, avg watch ~35% of it; S2 stuck at 34-37% skip / ~9s vs S1 25-30% / 13-16s — allowed levers (caption/colour) cannot close that gap. Today #7: caption back to #5 form (stat hook, no prompt), no cold open, winner red (rotation).",
+  "2026-12-02 (later): Windsor media_url shows video lengths: S1 15-27s with 55-68% watch-through, S2 19-27s with 34-47% -> S2 content holds worse, not length. User approved A/B 'clean opening': rules/POWER/ULT HUD hidden for first 3 s (--clean-open 3), match unchanged. #7 rerendered with it (same seed 406, same caption). Judge by 3-s skip vs no-CO baseline 33.7-37.2%."
  ]
 }
