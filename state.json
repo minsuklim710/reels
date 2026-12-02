@@ -72,12 +72,14 @@
    "ep": 7,
    "seed": 406,
    "winner": 0,
-   "status": "ready",
+   "status": "posted",
    "coldopen": false,
    "video": "media/s2_battle_07_red.mp4",
    "cover": "media/s2_battle_07_cover.jpg",
    "caption": "Red vs Yellow: 51% to 49% at 0:18. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #7. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-   "clean_open": 3
+   "clean_open": 3,
+   "media_id": "17977262976187980",
+   "posted_kst": "2026-12-02 16:22"
   }
  ],
  "notes": [
