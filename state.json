@@ -86,12 +86,14 @@
    "ep": 8,
    "seed": 409,
    "winner": 1,
-   "status": "ready",
+   "status": "posted",
    "caption": "Yellow 79%, Blue 21% at 0:12. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #8. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
    "coldopen": false,
    "clean_open": 3,
    "video": "media/s2_battle_08_blue.mp4",
-   "cover": "media/s2_battle_08_cover.jpg"
+   "cover": "media/s2_battle_08_cover.jpg",
+   "media_id": "18214594453371525",
+   "posted_kst": "2026-12-03 16:22"
   }
  ],
  "notes": [
