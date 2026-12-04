@@ -34,7 +34,8 @@
 /*SIM_START*/
 const W=540,H=960,DT=1/60,SUB=10,H_SUB=DT/SUB;
 const HCX=270,HCY=515,HR=270,HAPO=HR*Math.cos(Math.PI/6),NSUB=9;
-const RED=0,BLUE=1,YELLOW=2;
+const RED=0,BLUE=1,YELLOW=2,NONE=3;
+const EMPTY=(typeof location!=='undefined'&&new URLSearchParams(location.search).get('empty')==='1')?1:0;   // ?empty=1 -> arena starts blank, every tile is conquered live
 let BASE_SPD=[540,400,450],BASE_R=[9,9,10];          // balanced so each ability can win (measured win split 77/75/48 of 200)
 let RED_GAIN=1.02,SIZE_GAIN=1.03,RED_MAX=3780,YEL_MAX_R=70,BLUE_MAX=75,CLONE_R=7,CLONE_SPD=95,HIT_GAP=0.25,BLUE_GAP=0.5,BLUE_PER=0.06;   // balanced: measured winners R/B/Y 14/21/9 of 44 conquests
 let T_MAX=40,SEEK_SPD=420,SEEK_TURN=7,SEEK_LIFE=4,SEEK_R=4,SEEK_N=3,DRAIN=0.95,POW_MIN=0.5;                             // game ends when one colour owns 100% of the arena
@@ -65,9 +66,9 @@ function tileAt(x,y){
 }
 function rnd(s){let a=s.ra=(s.ra+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;}
 function createSim(seed){
-  const s={seed,ra:(seed*2654435761)|0,t:0,subN:0,tiles:new Uint8Array(N_TILES),count:[0,0,0],balls:[],events:[],onSub:null,
+  const s={seed,ra:(seed*2654435761)|0,t:0,subN:0,tiles:new Uint8Array(N_TILES),count:[0,0,0,0],balls:[],events:[],onSub:null,
            hits:[0,0,0],nextId:3,ultIdx:0,ultUntil:-1,ultU:[-1,-1,-1],waves:[],frozenT:[0,0,0],gauge:[0,0,0],walls:[0,0,0],ults:[0,0,0],seekers:[],drains:[0,0,0],leadLog:[],alive:[true,true,true],lastKiller:[null,null,null],elimT:[null,null,null],winT:null,winner:null};
-  for(let i=0;i<N_TILES;i++){s.tiles[i]=TRI[i].home;s.count[TRI[i].home]++;}
+  for(let i=0;i<N_TILES;i++){const h=EMPTY?NONE:TRI[i].home;s.tiles[i]=h;s.count[h]++;}
   for(let c=0;c<3;c++){                      // every ball starts near the centre, already driving into a border
     const home=-Math.PI/2+(2*Math.PI/3)*c+Math.PI/3,d=HR*0.48+rnd(s)*20;       // start in the heart of your own rhombus
     const a=rnd(s)*Math.PI*2;
@@ -168,7 +169,7 @@ function subStep(s){
   if(s.onSub) s.onSub(s);
 }
 function stepSim(s){for(let k=0;k<SUB;k++){if(s.winT!==null)return;subStep(s);}}
-const leader=s=>s.count.indexOf(Math.max(...s.count));
+const leader=s=>{const c=s.count.slice(0,3);return c.indexOf(Math.max(...c));};
 /* Grade a seed: one colour must conquer 100% within T_MAX, after a genuine fight */
 function evaluate(seed){
   const s=createSim(seed);let changes=0,lead=null;
@@ -189,6 +190,7 @@ const COL=[[255,59,92],[30,144,255],[255,208,0]],BORDER=['#FF8DA2','#7EC3FF','#F
 const ICON=['🔴','🔵','🟡'],NAME=['RED','BLUE','YELLOW'],SKILL=['SPEED','CLONE','SIZE'];
 const FONT='"Inter","Segoe UI","Helvetica Neue",Arial,sans-serif';
 const EP=parseInt(new URLSearchParams(location.search).get('ep')||'0',10);
+const HOOK1=new URLSearchParams(location.search).get('hook1')||'',HOOK2=new URLSearchParams(location.search).get('hook2')||'',HOOK_T=parseFloat(new URLSearchParams(location.search).get('hookt')||'3');   // bottom hook text from frame 0
 const CLEAN=parseFloat(new URLSearchParams(location.search).get('clean')||'0');   // ?clean=3 -> rules/POWER/ULT HUD hidden for the first 3 s, then fade in   // ?ep=3 -> series badge on the result screen
 const cv=document.getElementById('c'),ctx=cv.getContext('2d'),overlay=document.getElementById('overlay');
 const DPR=Math.max(2,window.devicePixelRatio||1);cv.width=W*DPR;cv.height=H*DPR;
@@ -341,8 +343,9 @@ function drawArena(){
   hexPath(0);ctx.fillStyle='#0b0b12';ctx.fill();ctx.lineJoin='round';
   for(let i=0;i<N_TILES;i++){
     const t=TRI[i],h=hold.get(i),c=h?h.col:sim.tiles[i],f=flash[i]/0.12,sc=1+0.18*f;
-    triPath(t,sc,1.6);ctx.fillStyle=rgba(COL[c],0.6);ctx.fill();ctx.lineWidth=1.1;ctx.strokeStyle=BORDER[c];ctx.stroke();
-    triPath(t,0.45,0);ctx.fillStyle='rgba(255,255,255,0.13)';ctx.fill();
+    if(c===NONE){triPath(t,sc,1.6);ctx.fillStyle='rgba(255,255,255,0.035)';ctx.fill();ctx.lineWidth=1;ctx.strokeStyle='rgba(255,255,255,0.16)';ctx.stroke();}
+    else{triPath(t,sc,1.6);ctx.fillStyle=rgba(COL[c],0.6);ctx.fill();ctx.lineWidth=1.1;ctx.strokeStyle=BORDER[c];ctx.stroke();
+    triPath(t,0.45,0);ctx.fillStyle='rgba(255,255,255,0.13)';ctx.fill();}
     if(f>0){triPath(t,sc,1.6);ctx.fillStyle=`rgba(255,255,255,${0.85*f})`;ctx.fill();}
   }
   for(const [lw,a,blur] of [[10,0.18,0],[4,1,22]]){hexPath(3);ctx.lineWidth=lw;ctx.strokeStyle=`rgba(255,255,255,${a})`;ctx.shadowColor='#ffffff';ctx.shadowBlur=blur;ctx.stroke();ctx.shadowBlur=0;}
@@ -406,7 +409,11 @@ function drawHUD(){
     for(let k=0;k<ULT_NEED[c];k++){const x=cx-ULT_NEED[c]*7+k*14+2;ctx.fillStyle=k<g?(on?'#FFFFFF':HEX[c]):'rgba(255,255,255,0.15)';if(k<g){ctx.shadowColor=HEX[c];ctx.shadowBlur=on?14:6;}ctx.fillRect(x,y-3,10,6);ctx.shadowBlur=0;}}
   ctx.globalAlpha=1;
   // bottom line: latest knockout, otherwise the rule
-  if(!result){
+  if((HOOK1||HOOK2)&&realT<HOOK_T){const ha=Math.min(1,(HOOK_T-realT)/0.3);ctx.save();ctx.globalAlpha=ha;
+    const g=ctx.createLinearGradient(0,770,0,800);g.addColorStop(0,'rgba(5,5,8,0)');g.addColorStop(1,'rgba(5,5,8,0.9)');ctx.fillStyle=g;ctx.fillRect(0,770,W,140);
+    if(HOOK1)neon(HOOK1,W/2,826,fitSize(HOOK1,42,W-40,900),'#FFFFFF','center',900,22);
+    if(HOOK2)neon(HOOK2,W/2,876,fitSize(HOOK2,26,W-40,900),'#FFD166','center',900,14);ctx.restore();}
+  else if(!result){
     const showN=notice&&realT-notice.t<1.8;
     if(showN){ctx.globalAlpha=Math.min(1,(1.8-(realT-notice.t))*2);neon(notice.txt,W/2,808,fitSize(notice.txt,19,W-40,900),HEX[notice.c],'center',900,20);ctx.globalAlpha=1;}
     else if(IA>0){ctx.globalAlpha=IA;neon('Stronger ball shatters weaker · KO = take their land',W/2,808,14,'#bbbbcc','center',700,6);ctx.globalAlpha=1;}
@@ -441,7 +448,7 @@ function drawResults(){
 }
 function render(){
   ctx.setTransform(DPR,0,0,DPR,0,0);ctx.fillStyle='#050508';ctx.fillRect(0,0,W,H);
-  const bg=ctx.createRadialGradient(HCX,HCY,60,HCX,HCY,460);const LDc=sim?COL[sim.count.indexOf(Math.max(...sim.count))]:[60,20,90];bg.addColorStop(0,rgba(LDc,0.16));bg.addColorStop(1,'rgba(5,5,8,0)');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
+  const bg=ctx.createRadialGradient(HCX,HCY,60,HCX,HCY,460);const LDc=sim?COL[leader(sim)]:[60,20,90];bg.addColorStop(0,rgba(LDc,0.16));bg.addColorStop(1,'rgba(5,5,8,0)');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
   ctx.save();if(shake>0) ctx.translate((Math.random()-0.5)*12*shake,(Math.random()-0.5)*12*shake);
   drawArena();
   for(const b of sim.balls) drawTrail(trails[b.id],COL[b.c],b.r,b.c===RED?0.05+0.004*(b.spd/BASE_SPD[RED]):0.09);   // keep the fast red comet short (no laser lines)

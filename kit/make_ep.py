@@ -36,7 +36,7 @@ def save_state(st):
 
 
 def pick_seed(st, want):
-    pool = [json.loads(l) for l in open(os.path.join(K, 'pool.jsonl')) if l.strip()]
+    pool = [json.loads(l) for l in open(os.path.join(K, os.environ.get('POOL', 'pool.jsonl'))) if l.strip()]
     used = set(st['used_seeds'])
     if want is None:  # rotate: colour with fewest season wins, never the same as last episode
         wins = [sum(1 for e in st['episodes'] if e['winner'] == c) for c in range(3)]
@@ -104,9 +104,15 @@ def main():
     ap.add_argument('--line2')
     ap.add_argument('--no-coldopen', action='store_true')
     ap.add_argument('--clean-open', type=float, default=0, help='hide rules/POWER/ULT HUD for the first N seconds (A/B, e.g. 3)')
+    ap.add_argument('--empty', action='store_true', help='arena starts blank (tiles conquered live); uses pool_empty.jsonl')
+    ap.add_argument('--hook1', help='bottom hook line 1, shown from frame 0')
+    ap.add_argument('--hook2', help='bottom hook line 2')
+    ap.add_argument('--hook-t', type=float, default=3)
     ap.add_argument('--dry', action='store_true', help='do not record the episode in state.json')
     a = ap.parse_args()
 
+    if a.empty:
+        os.environ['EMPTY'] = '1'; os.environ.setdefault('POOL', 'pool_empty.jsonl')
     st = load_state()
     ep = a.ep or st['ep_next']
     if a.seed is not None:
@@ -125,6 +131,8 @@ def main():
     env = dict(os.environ, EP=str(ep), CTA='0')
     if a.clean_open:
         env['CLEAN'] = str(a.clean_open)
+    if a.hook1: env['HOOK1'] = a.hook1
+    if a.hook2: env['HOOK2'] = a.hook2
     run(['node', 'render.js', 'game.html', str(seed), out, 'render'], env=env)
     run([sys.executable, 'audio.py', os.path.join(out, 'sound.json'), os.path.join(out, 'audio.wav')])
 
@@ -167,7 +175,7 @@ def main():
             'knockouts': [{'color': LOWER[c], 't_in_video': round(el[c] + off, 1)} for c in order],
             'ultimates': [{'t_in_video': round(t + off, 1), 'color': LOWER[c], 'pcts_rby': p}
                           for t, typ, c, *p in tl['events'] if typ == 'ult' and c >= 0],
-            'coldopen': co, 'clean_open': a.clean_open, 'video': final, 'cover_png': cov, 'cover_jpg': cov.replace('.png', '.jpg')}
+            'coldopen': co, 'clean_open': a.clean_open, 'empty': a.empty, 'hook': [a.hook1, a.hook2], 'video': final, 'cover_png': cov, 'cover_jpg': cov.replace('.png', '.jpg')}
     json.dump(meta, open(os.path.join(out, 'meta.json'), 'w'), indent=1)
     if not a.dry:
         st['used_seeds'].append(seed)

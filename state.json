@@ -1,5 +1,5 @@
 {
- "ep_next": 10,
+ "ep_next": 11,
  "used_seeds": [
   879,
   658,
@@ -9,7 +9,8 @@
   169,
   406,
   409,
-  224
+  224,
+  81
  ],
  "episodes": [
   {
@@ -108,6 +109,12 @@
    "caption": "Red 62%, Yellow 38% at 0:15. Only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #9. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
    "media_id": "18061628780805218",
    "posted_kst": "2026-12-04 16:43"
+  },
+  {
+   "ep": 10,
+   "seed": 81,
+   "winner": 0,
+   "status": "made"
   }
  ],
  "notes": [
