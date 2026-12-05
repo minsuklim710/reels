@@ -1,11 +1,12 @@
 {
  "season": 3,
- "design": "A: 4 baseline (H1 only) -> B: 2^(7-3) resolution IV fractional factorial, 16 runs in randomized order -> C: H9 follow CTA 5 days, then H10 story 5 days on the best B combination",
+ "design": "A: 4 baseline (H1 only) -> B: 2^(8-4) resolution IV fractional factorial, 16 runs in randomized order -> C: H9 follow CTA 5 days, then H10 story 5 days on the best B combination",
  "measure": "Windsor metrics at 24h +-2h after posting: media_reel_skip_rate, media_reel_avg_watch_time, watch-through=avg_watch/duration, log(views); followers_count daily",
  "decision": {
   "H2..H8": "main effect = mean(on 8 runs) - mean(off 8 runs); adopt if skip <= -3pt or avg watch >= +1.0s (or views >= +35% for H8) and the sign agrees in median",
   "H1": "baseline 4 eps watch-through >= 55% (S2 was 34-49%)",
-  "H9_H10": "5-day block: >= 2 new followers = likely effect, >= 3 = clear (base rate ~0.05/day)"
+  "H9_H10": "5-day block: >= 2 new followers = likely effect, >= 3 = clear (base rate ~0.05/day)",
+  "H11": "main effect on log(views) 8 vs 8: adopt if views >= +35% with median agreeing; secondary: 3-s skip"
  },
  "recheck": "after phase A: if skip SD > 3pt or watch SD > 1s, extend B to 32 runs or drop factors",
  "levels": {
@@ -15,7 +16,8 @@
   "H5_short": "+1: speed x1.5 (match ~15 s)",
   "H6_rise": "+1: note pitch rises with fill %",
   "H7_event": "+1: one event at ~9 s (to build)",
-  "H8_shape": "+1: non-hex arena (circle etc.)"
+  "H8_shape": "+1: non-hex arena (circle etc.)",
+  "H11_tophook": "+1: top title is a fixed hook line for the whole video instead of the neutral \"WHO FILLS THE MOST?\" (user hypothesis)"
  },
  "phaseB_runs": [
   {
@@ -24,8 +26,9 @@
    "H4_loop": -1,
    "H5_short": 1,
    "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": -1
+   "H7_event": -1,
+   "H8_shape": 1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": 1,
@@ -34,25 +37,28 @@
    "H5_short": 1,
    "H6_rise": -1,
    "H7_event": -1,
-   "H8_shape": -1
+   "H8_shape": -1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": -1,
    "H3_hook": -1,
    "H4_loop": -1,
    "H5_short": 1,
-   "H6_rise": -1,
+   "H6_rise": 1,
    "H7_event": 1,
-   "H8_shape": 1
+   "H8_shape": -1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": 1,
    "H3_hook": 1,
    "H4_loop": 1,
    "H5_short": -1,
-   "H6_rise": 1,
+   "H6_rise": -1,
    "H7_event": -1,
-   "H8_shape": -1
+   "H8_shape": 1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": 1,
@@ -61,16 +67,18 @@
    "H5_short": 1,
    "H6_rise": 1,
    "H7_event": 1,
-   "H8_shape": 1
+   "H8_shape": 1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": -1,
    "H3_hook": 1,
    "H4_loop": 1,
    "H5_short": 1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": -1
+   "H6_rise": 1,
+   "H7_event": -1,
+   "H8_shape": -1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": -1,
@@ -79,16 +87,18 @@
    "H5_short": -1,
    "H6_rise": -1,
    "H7_event": -1,
-   "H8_shape": -1
+   "H8_shape": -1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": -1,
    "H3_hook": -1,
    "H4_loop": 1,
    "H5_short": 1,
-   "H6_rise": 1,
+   "H6_rise": -1,
    "H7_event": -1,
-   "H8_shape": -1
+   "H8_shape": 1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": -1,
@@ -96,8 +106,9 @@
    "H4_loop": 1,
    "H5_short": -1,
    "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": 1
+   "H7_event": 1,
+   "H8_shape": -1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": 1,
@@ -105,35 +116,39 @@
    "H4_loop": 1,
    "H5_short": 1,
    "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": 1
+   "H7_event": 1,
+   "H8_shape": -1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": 1,
    "H3_hook": -1,
    "H4_loop": -1,
    "H5_short": -1,
-   "H6_rise": 1,
-   "H7_event": -1,
-   "H8_shape": 1
+   "H6_rise": -1,
+   "H7_event": 1,
+   "H8_shape": 1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": -1,
    "H3_hook": 1,
    "H4_loop": -1,
    "H5_short": 1,
+   "H6_rise": -1,
+   "H7_event": 1,
+   "H8_shape": 1,
+   "H11_tophook": -1
+  },
+  {
+   "H2_preroll": 1,
+   "H3_hook": -1,
+   "H4_loop": 1,
+   "H5_short": -1,
    "H6_rise": 1,
    "H7_event": -1,
-   "H8_shape": 1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": -1,
-   "H4_loop": 1,
-   "H5_short": -1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": -1
+   "H8_shape": -1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": -1,
@@ -141,17 +156,19 @@
    "H4_loop": -1,
    "H5_short": -1,
    "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": -1
+   "H7_event": -1,
+   "H8_shape": 1,
+   "H11_tophook": 1
   },
   {
    "H2_preroll": 1,
    "H3_hook": 1,
    "H4_loop": -1,
    "H5_short": -1,
-   "H6_rise": -1,
+   "H6_rise": 1,
    "H7_event": 1,
-   "H8_shape": 1
+   "H8_shape": -1,
+   "H11_tophook": -1
   },
   {
    "H2_preroll": -1,
@@ -160,7 +177,8 @@
    "H5_short": -1,
    "H6_rise": 1,
    "H7_event": 1,
-   "H8_shape": 1
+   "H8_shape": 1,
+   "H11_tophook": -1
   }
  ]
 }
