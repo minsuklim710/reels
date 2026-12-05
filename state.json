@@ -116,7 +116,7 @@
    "ep": 10,
    "seed": 261,
    "winner": 1,
-   "status": "ready",
+   "status": "posted",
    "coldopen": false,
    "clean_open": 3,
    "empty": true,
@@ -128,7 +128,9 @@
    "video": "media/s2_battle_10_blue.mp4",
    "cover": "media/s2_battle_10_finale_cover.jpg",
    "caption": "Season 2 finale: 3 wins each. Red owns 73% at 0:16 — only one ball takes 100%. 🔴🔵🟡\n⚔️ Season 2 · Battle #10. Pick your ball before it starts — who takes 100%?\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-   "title": "BATTLE SIMULATION #10"
+   "title": "BATTLE SIMULATION #10",
+   "media_id": "18027940925719166",
+   "posted_kst": "2026-12-05 17:16"
   }
  ],
  "notes": [
@@ -140,7 +142,8 @@
   "2026-12-03: followers 3, media 33. S2#7 (no CO + clean open 3s HUD hidden, ~22h): 1244 views, reach 1122, skip 31.5%, avg watch 10.7s, 4 likes, 0 comments/shares/saves. Best S2 skip/watch so far vs no-CO baseline 33.7-37.2% / 9.0-9.4s, but views at the ~1.2k floor (single sample). Still 1-9pt above S1 22.8-30.4% skip and 2-5s below 13-16s watch. Today #8: keep clean-open 3 + no CO for a 2nd sample, winner blue (rotation), caption same form; nothing else changed.",
   "2026-12-04: followers 3, media 34. S2#8 (no CO + clean open 3s, ~21h): 1593 views, reach 1410, skip 32.3%, avg watch 9.4s, 3 likes, 0 comments/shares/saves. #7 (clean, ~45h) 1247v/31.6%/10.7s. Clean open 2/2 below no-CO baseline 33.7-37.2% skip (-1.4 to -5.6pt) -> keep as default; but watch-time gain did not repeat (9.4s = baseline) and views still at 1.2-1.9k floor, followers flat at 3. Still 2-9pt above S1 skip. No other lever has data behind it -> today #9: format unchanged (no CO, clean open 3), winner yellow (rotation), same caption form.",
   "2026-12-05: followers 3 (flat 6 days), media 35. S2#9 (no CO + clean open 3s, ~21h): 1790 views, reach 1586, skip 33.5%, avg watch 9.4s, 1 like, 2 saves, 0 comments/shares. Clean-open trend 31.7 -> 32.3 -> 33.5% skip (#7/#8/#9) = drifting back to no-CO baseline 33.7-37.2%; watch 10.7 -> 9.4 -> 9.4s. Views stuck at 1.2-1.9k, S1 skip 22.8-30.4% / 13-16s still not reached. None of the allowed levers (colour/hook text/caption/coldopen) has data behind it -> today #10 standard format unchanged (no CO, clean open 3), winner by rotation. Empty-arena draft (seed 81) parked in 'drafts' pending user decision.",
-  "2026-12-05 (later): user: #10 is the Season 2 finale; use the empty-arena draft format with blue winning. Re-rendered #10 = seed 261 (only blue seed in pool_empty), --empty, bottom hook 'SEASON 2 FINALE · 3-3-3' / 'THIS BATTLE CROWNS THE CHAMPION', no CO, clean open 3. Standard #10 (seed 918) moved to drafts."
+  "2026-12-05 (later): user: #10 is the Season 2 finale; use the empty-arena draft format with blue winning. Re-rendered #10 = seed 261 (only blue seed in pool_empty), --empty, bottom hook 'SEASON 2 FINALE · 3-3-3' / 'THIS BATTLE CROWNS THE CHAMPION', no CO, clean open 3. Standard #10 (seed 918) moved to drafts.",
+  "2026-12-05: S2 finale #10 posted 2026-12-05 17:16 KST (empty arena, blue wins -> Blue Season 2 champion 4-3-3; title 'BATTLE SIMULATION #10'). Season 2 ends here."
  ],
  "drafts": [
   {
