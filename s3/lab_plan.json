@@ -17,7 +17,7 @@
   "H6_rise": "+1: note pitch rises with fill %",
   "H7_event": "+1: one event at ~9 s (to build)",
   "H8_shape": "+1: non-hex arena (circle etc.)",
-  "H11_tophook": "+1: top title is a fixed hook line for the whole video instead of the neutral \"WHO FILLS THE MOST?\" (user hypothesis)"
+  "H11_tophook": "+1: top title \"BATTLE SIMULATION #N\" (user wording) for the whole video; -1: \"WHO FILLS THE MOST?\". The SEASON 3 \u00b7 BATTLE #N badge stays the same in both levels so only the title differs."
  },
  "phaseB_runs": [
   {
