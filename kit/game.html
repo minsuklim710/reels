@@ -382,7 +382,7 @@ function drawHUD(){
   if(EP){const bt='⚔️ SEASON 2 · BATTLE #'+EP;ctx.font=`900 15px ${FONT}`;const tw=ctx.measureText(bt).width;
     rr(W/2-tw/2-14,LY.badge-11,tw+28,22,11);ctx.fillStyle='rgba(255,255,255,0.12)';ctx.fill();ctx.lineWidth=1.5;ctx.strokeStyle='rgba(255,255,255,0.85)';ctx.stroke();
     neon(bt,W/2,LY.badge+1,15,'#FFFFFF','center',900,8);}
-  const head='PICK YOUR BALL: WHO TAKES 100%? 💀';
+  const head=new URLSearchParams(location.search).get('title')||'PICK YOUR BALL: WHO TAKES 100%? 💀';
   neon(head,W/2,LY.head,fitSize(head,LY.hs,W-30,900),'#ffffff','center',900);
   const sub='🔴 +2% speed/hit · 🔵 wall = 3 hunters (−5%) · 🟡 +2% size/hit · ⚡ 5 walls = ULT';
   const IA=CLEAN?Math.max(0,Math.min(1,(realT-CLEAN)/0.3)):1;

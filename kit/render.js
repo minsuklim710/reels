@@ -8,7 +8,7 @@ const [,,html,seed,out,mode,frames]=process.argv;
  p.on('pageerror',e=>{console.error('PAGEERR',e.message);process.exit(1);});
  await p.addInitScript((cta)=>{window.__CTA=cta;window.requestAnimationFrame=()=>0;window.__soundLog=[];
    let a=4242;Math.random=function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};},process.env.CTA!=='0');
- await p.goto('file://'+path.resolve(html)+'?seed='+seed+(process.env.EP?'&ep='+process.env.EP:'')+(process.env.CLEAN?'&clean='+process.env.CLEAN:'')+(process.env.EMPTY?'&empty=1':'')+(process.env.HOOK1?'&hook1='+encodeURIComponent(process.env.HOOK1):'')+(process.env.HOOK2?'&hook2='+encodeURIComponent(process.env.HOOK2):''));await p.waitForTimeout(400);
+ await p.goto('file://'+path.resolve(html)+'?seed='+seed+(process.env.EP?'&ep='+process.env.EP:'')+(process.env.CLEAN?'&clean='+process.env.CLEAN:'')+(process.env.EMPTY?'&empty=1':'')+(process.env.HOOK1?'&hook1='+encodeURIComponent(process.env.HOOK1):'')+(process.env.TITLE?'&title='+encodeURIComponent(process.env.TITLE):'')+(process.env.HOOK2?'&hook2='+encodeURIComponent(process.env.HOOK2):''));await p.waitForTimeout(400);
  const info=await p.evaluate(()=>{start();return {ok:plan.ok,winner:plan.winner,winT:plan.winT,elimT:plan.elimT};});
  console.log('plan',JSON.stringify(info));
  const grab=()=>p.evaluate(()=>document.getElementById('c').toDataURL('image/jpeg',0.92).split(',')[1]);
