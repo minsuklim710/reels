@@ -18,6 +18,7 @@
       return Math.hypot(qx, qy) * Math.sign(qy);
     },
     circle(x, y, r) { return Math.hypot(x, y) - r * 1.06; },
+    roundsq(x, y, r) { const k = r * 0.93, c = 60, qx = Math.abs(x) - (k - c), qy = Math.abs(y) - (k - c); return Math.hypot(Math.max(qx, 0), Math.max(qy, 0)) + Math.min(Math.max(qx, qy), 0) - c; },
   };
 
   function buildCells(shape, side, r) {
@@ -93,6 +94,12 @@
           const va = a.vx * ux + a.vy * uy, vb = b.vx * ux + b.vy * uy; if (va - vb > 0) { a.vx += (vb - va) * ux; a.vy += (vb - va) * uy; b.vx += (va - vb) * ux; b.vy += (va - vb) * uy; s.events.push({ type: 'bump', c: a.c, d: b.c }); } }
       }
       for (const b of s.balls) { const sp = Math.hypot(b.vx, b.vy) || 1; b.vx *= o.spd / sp; b.vy *= o.spd / sp; paint(s, b); }
+    }
+    if (o.event && !s.wiped && s.t >= o.event) { // H7: one zone is wiped back to empty
+      s.wiped = true; let bx = 0, by = 0, tries = 0; do { const a = s.R() * 2 * Math.PI, d = s.R() * o.apothem * 0.55; bx = CX + Math.cos(a) * d; by = CY + Math.sin(a) * d; tries++; } while (s.sdf(bx, by) > -100 && tries < 50);
+      const rr = (o.wipeR || 100) ** 2; let n = 0;
+      for (let i = 0; i < s.N; i++) { const c = s.cells[i], dx = c.x - bx, dy = c.y - by; if (dx * dx + dy * dy <= rr && s.own[i] >= 0) { s.count[s.own[i]]--; s.own[i] = -1; s.filled--; s.flash[i] = 1; n++; } }
+      s.wipe = { x: bx, y: by, r: Math.sqrt(rr), t: s.t, n }; s.events.push({ type: 'wipe', n });
     }
     s.t += DT;
     for (let i = 0; i < s.N; i++) if (s.flash[i] > 0) s.flash[i] = Math.max(0, s.flash[i] - DT / 0.18);

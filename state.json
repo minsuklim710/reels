@@ -145,7 +145,8 @@
   "2026-12-05 (later): user: #10 is the Season 2 finale; use the empty-arena draft format with blue winning. Re-rendered #10 = seed 261 (only blue seed in pool_empty), --empty, bottom hook 'SEASON 2 FINALE · 3-3-3' / 'THIS BATTLE CROWNS THE CHAMPION', no CO, clean open 3. Standard #10 (seed 918) moved to drafts.",
   "2026-12-05: S2 finale #10 posted 2026-12-05 17:16 KST (empty arena, blue wins -> Blue Season 2 champion 4-3-3; title 'BATTLE SIMULATION #10'). Season 2 ends here.",
   "2026-12-05 (evening): daily task PAUSED by user until Season 3 format is decided. Finale #10 at ~6.5h: 2052 views, reach 1853, skip 34.1%, watch 9.9s, 10 likes, 1 save. Season review: S1 watch-through 58-62% on every reel (hits and flops), S2 34-49%; S2 avg watch stuck 8.9-10.7s regardless of length; 0 shares on all 14 reels; followers 3.",
-  "2026-12-06: Season 3 = lab (user approved 30-episode plan: 4 baseline + 16-run 2^(7-3) factorial + 2x5 follower blocks, see s3/lab_plan.json). New paint-race engine in s3/. Prototype S3#1 (seed 2, red comeback from 26% at 0:16 to 36%) rendered, awaiting user review."
+  "2026-12-06: Season 3 = lab (user approved 30-episode plan: 4 baseline + 16-run 2^(7-3) factorial + 2x5 follower blocks, see s3/lab_plan.json). New paint-race engine in s3/. Prototype S3#1 (seed 2, red comeback from 26% at 0:16 to 36%) rendered, awaiting user review.",
+  "2026-12-06: S3 lab settings (user): 2 reels/day, both published at the same fixed time 18:00 KST; H11 = top title 'BATTLE SIMULATION #N'. Phase B days are fold-over pairs. Seed selection holds match length 20-25 s for every factor except H5 (13-17 s). Day 1 = #1 (seed 2, red) + #2 (seed 5, blue), H1 baseline."
  ],
  "drafts": [
   {
@@ -169,22 +170,63 @@
   }
  ],
  "season3": {
-  "ep_next": 2,
+  "ep_next": 3,
   "used_seeds": [
-   2
+   2,
+   5
   ],
   "episodes": [
    {
     "ep": 1,
+    "day": 1,
     "phase": "A",
-    "factors": "H1 baseline",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": -1,
+     "H4_loop": -1,
+     "H5_short": -1,
+     "H6_rise": -1,
+     "H7_event": -1,
+     "H8_shape": -1,
+     "H11_tophook": -1
+    },
     "seed": 2,
     "winner": 0,
-    "status": "draft",
+    "duration": 25.8,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #1. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
     "video": "media/s3_battle_01_red.mp4",
-    "cover": "media/s3_battle_01_cover.jpg",
-    "duration": 25.8
+    "cover": "media/s3_battle_01_cover.jpg"
+   },
+   {
+    "ep": 2,
+    "day": 1,
+    "phase": "A",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": -1,
+     "H4_loop": -1,
+     "H5_short": -1,
+     "H6_rise": -1,
+     "H7_event": -1,
+     "H8_shape": -1,
+     "H11_tophook": -1
+    },
+    "seed": 5,
+    "winner": 1,
+    "duration": 24.57,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #2. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_02_blue.mp4",
+    "cover": "media/s3_battle_02_cover.jpg"
    }
+  ],
+  "post_time_kst": "18:00",
+  "followers_log": [
+   [
+    "2026-12-06",
+    3
+   ]
   ]
  }
 }

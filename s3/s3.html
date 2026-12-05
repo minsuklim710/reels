@@ -26,7 +26,7 @@ const rgba=(c,a)=>`rgba(${c[0]},${c[1]},${c[2]},${a})`;
 function fitSize(t,s,maxW,wt){ctx.font=`${wt} ${s}px ${FONT}`;const w=ctx.measureText(t).width;return w>maxW?s*maxW/w:s;}
 function neon(t,x,y,s,col,al='center',wt=900,blur=16){ctx.font=`${wt} ${s}px ${FONT}`;ctx.textAlign=al;ctx.textBaseline='middle';ctx.shadowColor=col;ctx.shadowBlur=blur;ctx.fillStyle=col;ctx.fillText(t,x,y);ctx.shadowBlur=0;ctx.fillStyle='#fff';ctx.globalAlpha*=0.9;ctx.fillText(t,x,y);ctx.globalAlpha/=0.9;}
 function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
-const opt={shape:SHAPE};if(SPD!==1){opt.spd=S3.CFG.spd*SPD;opt.turn=S3.CFG.turn*SPD;}
+const EVENT=+(P('event')||0);const opt={shape:SHAPE};if(SPD!==1){opt.spd=S3.CFG.spd*SPD;opt.turn=S3.CFG.turn*SPD;}if(EVENT)opt.event=EVENT;
 let sim,realT=0,simT=0,state='play',endAt=null,trails=[[],[],[]],shake=0,banner=null;
 const RES_T=LOOP?1.1:2.2;     // seconds of result screen
 window.__soundLog=[];const snd=(name,f)=>window.__soundLog.push({name,f,t:realT});
@@ -34,7 +34,9 @@ const PENTA=[261.63,293.66,329.63,392,440,523.25,587.33,659.26,783.99,880];
 function start(){sim=S3.createSim(SEED,opt);realT=0;
   // H2 preroll: simulate silently, video starts mid-match
   while(sim.t<PREROLL-1e-9){S3.step(sim);sim.events.length=0;for(const b of sim.balls)pushTrail(b);}
-  window.plan={ok:true,seed:SEED,N:sim.N};}
+  window.plan={ok:true,seed:SEED,N:sim.N};
+  if(LOOP){render();snap=document.createElement('canvas');snap.width=cv.width;snap.height=cv.height;snap.getContext('2d').drawImage(cv,0,0);}}
+let snap=null;
 function pushTrail(b){const t=trails[b.c];t.push([b.x,b.y]);if(t.length>14)t.shift();}
 let lastLead=-1,leadSince=0,noteN=0;
 function advance(dt){
@@ -42,13 +44,14 @@ function advance(dt){
   if(state==='play'){
     for(let k=0;k<Math.round(dt/S3.DT);k++){S3.step(sim);handle(sim.events);sim.events.length=0;for(const b of sim.balls)pushTrail(b);if(sim.done)break;}
     if(sim.done){state='result';endAt=realT;shake=1;snd('win',0);}
-  } else if(state==='result'){ if(realT-endAt>=RES_T) state='done'; }
+  } else if(state==='result'){ if(realT-endAt>=RES_T+(LOOP?0.4:0)) state='done'; }
   shake=Math.max(0,shake-dt*2.5);
 }
 function handle(ev){
   const fill=sim.filled/sim.N;
   for(const e of ev){
     if(e.type==='wall'){const idx=RISE?Math.min(PENTA.length-1,Math.floor(fill*PENTA.length*0.999)+(noteN++%2)):((e.c*3+noteN++)%PENTA.length);snd(e.c===1?'marimba':'kalimba',PENTA[Math.max(0,idx)]);}
+    else if(e.type==='wipe'){snd('elim',0);shake=1;banner={t:realT,c:-1,txt:'⚡ ZONE WIPED — '+e.n+' TILES EMPTY AGAIN'};}
     else if(e.type==='bump'){snd('kill',440);shake=Math.max(shake,0.35);}
     else if(e.type==='lead'){ if(realT-leadSince>0.6){snd('lead',0);banner={t:realT,c:e.c,txt:ICON[e.c]+' '+NAME[e.c]+' TAKES THE LEAD'};} leadSince=realT; }
   }
@@ -81,7 +84,7 @@ function drawHUD(){
   ctx.restore();rr(bx,by,bw,bh,10);ctx.lineWidth=2;ctx.strokeStyle='rgba(255,255,255,0.7)';ctx.stroke();
   const fill=Math.floor(100*sim.filled/sim.N),left=100-fill;
   const nLeft=sim.N-sim.filled;neon(state==='play'?(left<5?`ONLY ${nLeft} EMPTY TILE${nLeft===1?'':'S'} LEFT`:`EMPTY TILES LEFT: ${left}%`):'ARENA FULL',W/2,256,fitSize('EMPTY TILES LEFT: 100%',19,W-40,900),left<10&&state==='play'?'#FFD166':'#cfd3e0','center',900,left<=10?14:6);
-  if(banner&&realT-banner.t<1.4&&state==='play'){ctx.globalAlpha=Math.min(1,(1.4-(realT-banner.t))*3);neon(banner.txt,W/2,846,fitSize(banner.txt,26,W-40,900),HEX[banner.c],'center',900,22);ctx.globalAlpha=1;}
+  if(banner&&realT-banner.t<1.4&&state==='play'&&!(HOOK1&&realT<HOOK_T)){ctx.globalAlpha=Math.min(1,(1.4-(realT-banner.t))*3);neon(banner.txt,W/2,846,fitSize(banner.txt,26,W-40,900),banner.c<0?'#ffffff':HEX[banner.c],'center',900,22);ctx.globalAlpha=1;}
   else if(state==='play'&&!(HOOK1&&realT<HOOK_T)){ctx.globalAlpha=0.85;neon('Touch a tile = it\'s yours · Full arena = game over',W/2,846,fitSize('Touch a tile = it\'s yours · Full arena = game over',15,W-40,700),'#bbbbcc','center',700,6);ctx.globalAlpha=1;}
   if(HOOK1&&realT<HOOK_T){const a=Math.min(1,(HOOK_T-realT)/0.3);ctx.globalAlpha=a;neon(HOOK1,W/2,846,fitSize(HOOK1,40,W-40,900),'#fff','center',900,22);if(HOOK2)neon(HOOK2,W/2,892,fitSize(HOOK2,24,W-40,900),'#FFD166','center',900,14);ctx.globalAlpha=1;}
 }
@@ -100,7 +103,9 @@ function render(){
   ctx.setTransform(DPR,0,0,DPR,0,0);ctx.fillStyle='#050508';ctx.fillRect(0,0,W,H);
   const L=sim.count.indexOf(Math.max(...sim.count));const bg=ctx.createRadialGradient(CX,CY,60,CX,CY,470);bg.addColorStop(0,sim.filled?rgba(COL[L],0.16):'rgba(60,20,90,0.2)');bg.addColorStop(1,'rgba(5,5,8,0)');ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
   ctx.save();if(shake>0)ctx.translate((Math.random()-0.5)*8*shake,(Math.random()-0.5)*8*shake);
-  drawArena();if(state==='play')drawBalls();ctx.restore();
+  drawArena();if(sim.wipe&&sim.t-sim.wipe.t<0.8){const k=(sim.t-sim.wipe.t)/0.8;ctx.globalAlpha=1-k;ctx.lineWidth=6;ctx.strokeStyle='#fff';ctx.shadowColor='#fff';ctx.shadowBlur=30;ctx.beginPath();ctx.arc(sim.wipe.x,sim.wipe.y,sim.wipe.r*(0.6+0.6*k),0,7);ctx.stroke();ctx.shadowBlur=0;ctx.globalAlpha=1;}
+  if(state==='play')drawBalls();ctx.restore();
   drawHUD();if(state!=='play')drawResult();
+  if(LOOP&&snap&&state!=='play'&&realT-endAt>RES_T){const k=Math.min(1,(realT-endAt-RES_T)/0.3);ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=k;ctx.drawImage(snap,0,0);ctx.globalAlpha=1;ctx.setTransform(DPR,0,0,DPR,0,0);}
 }
 </script></body></html>

@@ -17,168 +17,185 @@
   "H6_rise": "+1: note pitch rises with fill %",
   "H7_event": "+1: one event at ~9 s (to build)",
   "H8_shape": "+1: non-hex arena (circle etc.)",
-  "H11_tophook": "+1: top title \"BATTLE SIMULATION #N\" (user wording) for the whole video; -1: \"WHO FILLS THE MOST?\". The SEASON 3 \u00b7 BATTLE #N badge stays the same in both levels so only the title differs."
+  "H11_tophook": "+1: top title is a fixed hook line for the whole video instead of the neutral \"WHO FILLS THE MOST?\" (user hypothesis)"
  },
- "phaseB_runs": [
-  {
-   "H2_preroll": 1,
-   "H3_hook": -1,
-   "H4_loop": -1,
-   "H5_short": 1,
-   "H6_rise": 1,
-   "H7_event": -1,
-   "H8_shape": 1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": 1,
-   "H4_loop": -1,
-   "H5_short": 1,
-   "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": -1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": -1,
-   "H4_loop": -1,
-   "H5_short": 1,
-   "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": -1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": 1,
-   "H4_loop": 1,
-   "H5_short": -1,
-   "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": 1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": 1,
-   "H4_loop": 1,
-   "H5_short": 1,
-   "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": 1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": 1,
-   "H4_loop": 1,
-   "H5_short": 1,
-   "H6_rise": 1,
-   "H7_event": -1,
-   "H8_shape": -1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": -1,
-   "H4_loop": -1,
-   "H5_short": -1,
-   "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": -1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": -1,
-   "H4_loop": 1,
-   "H5_short": 1,
-   "H6_rise": -1,
-   "H7_event": -1,
-   "H8_shape": 1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": 1,
-   "H4_loop": 1,
-   "H5_short": -1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": -1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": -1,
-   "H4_loop": 1,
-   "H5_short": 1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": -1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": -1,
-   "H4_loop": -1,
-   "H5_short": -1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": 1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": 1,
-   "H4_loop": -1,
-   "H5_short": 1,
-   "H6_rise": -1,
-   "H7_event": 1,
-   "H8_shape": 1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": -1,
-   "H4_loop": 1,
-   "H5_short": -1,
-   "H6_rise": 1,
-   "H7_event": -1,
-   "H8_shape": -1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": 1,
-   "H4_loop": -1,
-   "H5_short": -1,
-   "H6_rise": 1,
-   "H7_event": -1,
-   "H8_shape": 1,
-   "H11_tophook": 1
-  },
-  {
-   "H2_preroll": 1,
-   "H3_hook": 1,
-   "H4_loop": -1,
-   "H5_short": -1,
-   "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": -1,
-   "H11_tophook": -1
-  },
-  {
-   "H2_preroll": -1,
-   "H3_hook": -1,
-   "H4_loop": 1,
-   "H5_short": -1,
-   "H6_rise": 1,
-   "H7_event": 1,
-   "H8_shape": 1,
-   "H11_tophook": -1
-  }
- ]
+ "phaseB_days": [
+  [
+   {
+    "H2_preroll": 1,
+    "H3_hook": 1,
+    "H4_loop": -1,
+    "H5_short": 1,
+    "H6_rise": -1,
+    "H7_event": -1,
+    "H8_shape": -1,
+    "H11_tophook": 1
+   },
+   {
+    "H2_preroll": -1,
+    "H3_hook": -1,
+    "H4_loop": 1,
+    "H5_short": -1,
+    "H6_rise": 1,
+    "H7_event": 1,
+    "H8_shape": 1,
+    "H11_tophook": -1
+   }
+  ],
+  [
+   {
+    "H2_preroll": -1,
+    "H3_hook": 1,
+    "H4_loop": -1,
+    "H5_short": 1,
+    "H6_rise": -1,
+    "H7_event": 1,
+    "H8_shape": 1,
+    "H11_tophook": -1
+   },
+   {
+    "H2_preroll": 1,
+    "H3_hook": -1,
+    "H4_loop": 1,
+    "H5_short": -1,
+    "H6_rise": 1,
+    "H7_event": -1,
+    "H8_shape": -1,
+    "H11_tophook": 1
+   }
+  ],
+  [
+   {
+    "H2_preroll": 1,
+    "H3_hook": -1,
+    "H4_loop": -1,
+    "H5_short": 1,
+    "H6_rise": 1,
+    "H7_event": -1,
+    "H8_shape": 1,
+    "H11_tophook": -1
+   },
+   {
+    "H2_preroll": -1,
+    "H3_hook": 1,
+    "H4_loop": 1,
+    "H5_short": -1,
+    "H6_rise": -1,
+    "H7_event": 1,
+    "H8_shape": -1,
+    "H11_tophook": 1
+   }
+  ],
+  [
+   {
+    "H2_preroll": -1,
+    "H3_hook": 1,
+    "H4_loop": 1,
+    "H5_short": 1,
+    "H6_rise": 1,
+    "H7_event": -1,
+    "H8_shape": -1,
+    "H11_tophook": -1
+   },
+   {
+    "H2_preroll": 1,
+    "H3_hook": -1,
+    "H4_loop": -1,
+    "H5_short": -1,
+    "H6_rise": -1,
+    "H7_event": 1,
+    "H8_shape": 1,
+    "H11_tophook": 1
+   }
+  ],
+  [
+   {
+    "H2_preroll": -1,
+    "H3_hook": -1,
+    "H4_loop": -1,
+    "H5_short": 1,
+    "H6_rise": 1,
+    "H7_event": 1,
+    "H8_shape": -1,
+    "H11_tophook": 1
+   },
+   {
+    "H2_preroll": 1,
+    "H3_hook": 1,
+    "H4_loop": 1,
+    "H5_short": -1,
+    "H6_rise": -1,
+    "H7_event": -1,
+    "H8_shape": 1,
+    "H11_tophook": -1
+   }
+  ],
+  [
+   {
+    "H2_preroll": 1,
+    "H3_hook": 1,
+    "H4_loop": 1,
+    "H5_short": 1,
+    "H6_rise": 1,
+    "H7_event": 1,
+    "H8_shape": 1,
+    "H11_tophook": 1
+   },
+   {
+    "H2_preroll": -1,
+    "H3_hook": -1,
+    "H4_loop": -1,
+    "H5_short": -1,
+    "H6_rise": -1,
+    "H7_event": -1,
+    "H8_shape": -1,
+    "H11_tophook": -1
+   }
+  ],
+  [
+   {
+    "H2_preroll": 1,
+    "H3_hook": -1,
+    "H4_loop": 1,
+    "H5_short": 1,
+    "H6_rise": -1,
+    "H7_event": 1,
+    "H8_shape": -1,
+    "H11_tophook": -1
+   },
+   {
+    "H2_preroll": -1,
+    "H3_hook": 1,
+    "H4_loop": -1,
+    "H5_short": -1,
+    "H6_rise": 1,
+    "H7_event": -1,
+    "H8_shape": 1,
+    "H11_tophook": 1
+   }
+  ],
+  [
+   {
+    "H2_preroll": -1,
+    "H3_hook": -1,
+    "H4_loop": 1,
+    "H5_short": 1,
+    "H6_rise": -1,
+    "H7_event": -1,
+    "H8_shape": 1,
+    "H11_tophook": 1
+   },
+   {
+    "H2_preroll": 1,
+    "H3_hook": 1,
+    "H4_loop": -1,
+    "H5_short": -1,
+    "H6_rise": 1,
+    "H7_event": 1,
+    "H8_shape": -1,
+    "H11_tophook": -1
+   }
+  ]
+ ],
+ "posting": "2 reels per day, both published at the same fixed time (18:00 KST). Phase B days are fold-over pairs (run x and its mirror -x), so every factor is ON in one reel and OFF in the other on the same day: main effects are estimated within-day and day-to-day swings cancel."
 }
