@@ -147,7 +147,8 @@
   "2026-12-05 (evening): daily task PAUSED by user until Season 3 format is decided. Finale #10 at ~6.5h: 2052 views, reach 1853, skip 34.1%, watch 9.9s, 10 likes, 1 save. Season review: S1 watch-through 58-62% on every reel (hits and flops), S2 34-49%; S2 avg watch stuck 8.9-10.7s regardless of length; 0 shares on all 14 reels; followers 3.",
   "2026-12-06: Season 3 = lab (user approved 30-episode plan: 4 baseline + 16-run 2^(7-3) factorial + 2x5 follower blocks, see s3/lab_plan.json). New paint-race engine in s3/. Prototype S3#1 (seed 2, red comeback from 26% at 0:16 to 36%) rendered, awaiting user review.",
   "2026-12-06: S3 lab settings (user): 2 reels/day, both published at the same fixed time 18:00 KST; H11 = top title 'BATTLE SIMULATION #N'. Phase B days are fold-over pairs. Seed selection holds match length 20-25 s for every factor except H5 (13-17 s). Day 1 = #1 (seed 2, red) + #2 (seed 5, blue), H1 baseline.",
-  "2026-12-06: user set S3 post time to 16:30 KST (both reels together). Day 1 missed today's 16:30, posts at the next 16:30 after approval."
+  "2026-12-06: user set S3 post time to 16:30 KST (both reels together). Day 1 missed today's 16:30, posts at the next 16:30 after approval.",
+  "2026-12-06: S3 Day 1 (#1 red, #2 blue, H1 baseline) posted together at 16:43 KST (user approved late; from tomorrow 16:30 KST). Day 1 24-h metrics due at tomorrow's 16:30 run."
  ],
  "drafts": [
   {
@@ -195,9 +196,11 @@
     "winner": 0,
     "duration": 25.8,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #1. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "ready",
+    "status": "posted",
     "video": "media/s3_battle_01_red.mp4",
-    "cover": "media/s3_battle_01_cover.jpg"
+    "cover": "media/s3_battle_01_cover.jpg",
+    "media_id": "17973381882204692",
+    "posted_kst": "2026-12-06 16:43"
    },
    {
     "ep": 2,
@@ -217,9 +220,11 @@
     "winner": 1,
     "duration": 24.57,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #2. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "ready",
+    "status": "posted",
     "video": "media/s3_battle_02_blue.mp4",
-    "cover": "media/s3_battle_02_cover.jpg"
+    "cover": "media/s3_battle_02_cover.jpg",
+    "media_id": "18144751834724397",
+    "posted_kst": "2026-12-06 16:43"
    }
   ],
   "post_time_kst": "16:30",
