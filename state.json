@@ -151,7 +151,8 @@
   "2026-12-06: S3 Day 1 (#1 red, #2 blue, H1 baseline) posted together at 16:43 KST (user approved late; from tomorrow 16:30 KST). Day 1 24-h metrics due at tomorrow's 16:30 run.",
   "2026-12-07: S3 Day 2 (#3 seed 10 yellow 23.4s, #4 seed 3 red 26.2s, H1 baseline) ready, awaiting approval. Day 1 at ~19h (not m24): #1 2116 views skip 35.3% watch 11.5s; #2 4274 views skip 30.8% watch 12.0s; followers 3 (12-06).",
   "2026-12-07: user approved S3 Day 2 pair (#3, #4) in session; posts at 16:30 KST.",
-  "2026-12-07 16:33: S3 Day 2 (#3,#4) NOT posted at 16:30 — every Windsor call (create_video_post x5, get_data x2) blocked by a transient tool-safety-check error before reaching Instagram. Status stays approved; Day 1 m24 not recorded yet."
+  "2026-12-07 16:33: S3 Day 2 (#3,#4) NOT posted at 16:30 — every Windsor call (create_video_post x5, get_data x2) blocked by a transient tool-safety-check error before reaching Instagram. Status stays approved; Day 1 m24 not recorded yet.",
+  "2026-12-07 16:58: S3 Day 2 (#3, #4) posted at 16:58 KST (28 min late: tool safety check failed 16:30-16:50; user asked to retry). Windsor cache 5.2h old at 16:57 (no on-demand refresh on plan) -> Day 1 24h metrics not yet available; latest = ~19h values."
  ],
  "drafts": [
   {
@@ -249,9 +250,11 @@
     "winner": 2,
     "duration": 23.4,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #3. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_03_yellow.mp4",
-    "cover": "media/s3_battle_03_cover.jpg"
+    "cover": "media/s3_battle_03_cover.jpg",
+    "media_id": "18197975428403274",
+    "posted_kst": "2026-12-07 16:58"
    },
    {
     "ep": 4,
@@ -271,9 +274,11 @@
     "winner": 0,
     "duration": 26.17,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #4. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_04_red.mp4",
-    "cover": "media/s3_battle_04_cover.jpg"
+    "cover": "media/s3_battle_04_cover.jpg",
+    "media_id": "17970592136984822",
+    "posted_kst": "2026-12-07 16:58"
    }
   ],
   "post_time_kst": "16:30",
