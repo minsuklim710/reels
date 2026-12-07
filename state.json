@@ -149,7 +149,8 @@
   "2026-12-06: S3 lab settings (user): 2 reels/day, both published at the same fixed time 18:00 KST; H11 = top title 'BATTLE SIMULATION #N'. Phase B days are fold-over pairs. Seed selection holds match length 20-25 s for every factor except H5 (13-17 s). Day 1 = #1 (seed 2, red) + #2 (seed 5, blue), H1 baseline.",
   "2026-12-06: user set S3 post time to 16:30 KST (both reels together). Day 1 missed today's 16:30, posts at the next 16:30 after approval.",
   "2026-12-06: S3 Day 1 (#1 red, #2 blue, H1 baseline) posted together at 16:43 KST (user approved late; from tomorrow 16:30 KST). Day 1 24-h metrics due at tomorrow's 16:30 run.",
-  "2026-12-07: S3 Day 2 (#3 seed 10 yellow 23.4s, #4 seed 3 red 26.2s, H1 baseline) ready, awaiting approval. Day 1 at ~19h (not m24): #1 2116 views skip 35.3% watch 11.5s; #2 4274 views skip 30.8% watch 12.0s; followers 3 (12-06)."
+  "2026-12-07: S3 Day 2 (#3 seed 10 yellow 23.4s, #4 seed 3 red 26.2s, H1 baseline) ready, awaiting approval. Day 1 at ~19h (not m24): #1 2116 views skip 35.3% watch 11.5s; #2 4274 views skip 30.8% watch 12.0s; followers 3 (12-06).",
+  "2026-12-07: user approved S3 Day 2 pair (#3, #4) in session; posts at 16:30 KST."
  ],
  "drafts": [
   {
@@ -247,7 +248,7 @@
     "winner": 2,
     "duration": 23.4,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #3. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "ready",
+    "status": "approved",
     "video": "media/s3_battle_03_yellow.mp4",
     "cover": "media/s3_battle_03_cover.jpg"
    },
@@ -269,7 +270,7 @@
     "winner": 0,
     "duration": 26.17,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #4. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "ready",
+    "status": "approved",
     "video": "media/s3_battle_04_red.mp4",
     "cover": "media/s3_battle_04_cover.jpg"
    }
