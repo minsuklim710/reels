@@ -154,7 +154,8 @@
   "2026-12-07 16:33: S3 Day 2 (#3,#4) NOT posted at 16:30 — every Windsor call (create_video_post x5, get_data x2) blocked by a transient tool-safety-check error before reaching Instagram. Status stays approved; Day 1 m24 not recorded yet.",
   "2026-12-07 16:58: S3 Day 2 (#3, #4) posted at 16:58 KST (28 min late: tool safety check failed 16:30-16:50; user asked to retry). Windsor cache 5.2h old at 16:57 (no on-demand refresh on plan) -> Day 1 24h metrics not yet available; latest = ~19h values.",
   "2026-12-07: followers 4. Day 1 m24 (18:06, ~25.4h): #1 2122 views skip 35.2% watch 11.5s (45%); #2 4304 views skip 30.9% watch 12.0s (49%). Day 2 at ~1h: #3 skip 22.2%, #4 skip 23.5% (early, not comparable).",
-  "2026-12-08: S3 Day 3 (phase B fold-over 1: #5 seed 13 blue 17.2s H2,H3,H5,H11 on; #6 seed 56 yellow 26.3s H4,H6,H7,H8 on) ready, awaiting approval. Day 2 at ~19h: #3 2741 views skip 30.8% watch 10.9s; #4 1936 views skip 27.2% watch 15.1s."
+  "2026-12-08: S3 Day 3 (phase B fold-over 1: #5 seed 13 blue 17.2s H2,H3,H5,H11 on; #6 seed 56 yellow 26.3s H4,H6,H7,H8 on) ready, awaiting approval. Day 2 at ~19h: #3 2741 views skip 30.8% watch 10.9s; #4 1936 views skip 27.2% watch 15.1s.",
+  "2026-12-08 16:31: S3 Day 3 (#5,#6) NOT posted — no user approval in session. followers 5. Day 2 m24 (~23.5h): #3 2761 views skip 30.9% watch 10.9s (46%); #4 1943 views skip 27.2% watch 15.2s (58%). Phase A (4 eps) skip SD ~3.3pt, watch SD ~1.9s -> exceeds recheck thresholds; asked user re 32 runs."
  ],
  "drafts": [
   {
@@ -280,7 +281,18 @@
     "video": "media/s3_battle_03_yellow.mp4",
     "cover": "media/s3_battle_03_cover.jpg",
     "media_id": "18197975428403274",
-    "posted_kst": "2026-12-07 16:58"
+    "posted_kst": "2026-12-07 16:58",
+    "m24": {
+     "views": 2761,
+     "reach": 2380,
+     "skip": 0.309,
+     "avg_watch_s": 10.874,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-08 16:31"
+    }
    },
    {
     "ep": 4,
@@ -304,7 +316,18 @@
     "video": "media/s3_battle_04_red.mp4",
     "cover": "media/s3_battle_04_cover.jpg",
     "media_id": "17970592136984822",
-    "posted_kst": "2026-12-07 16:58"
+    "posted_kst": "2026-12-07 16:58",
+    "m24": {
+     "views": 1943,
+     "reach": 1503,
+     "skip": 0.272,
+     "avg_watch_s": 15.152,
+     "likes": 9,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-08 16:31"
+    }
    },
    {
     "ep": 5,
@@ -360,6 +383,10 @@
    [
     "2026-12-07",
     4
+   ],
+   [
+    "2026-12-08",
+    5
    ]
   ]
  }
