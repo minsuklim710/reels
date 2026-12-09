@@ -158,7 +158,8 @@
   "2026-12-08 16:31: S3 Day 3 (#5,#6) NOT posted — no user approval in session. followers 5. Day 2 m24 (~23.5h): #3 2761 views skip 30.9% watch 10.9s (46%); #4 1943 views skip 27.2% watch 15.2s (58%). Phase A (4 eps) skip SD ~3.3pt, watch SD ~1.9s -> exceeds recheck thresholds; asked user re 32 runs.",
   "2026-12-08 16:34: S3 Day 3 (#5, #6) posted after user said \"지금 올려\" in session (~3 min after 16:30). Phase B size decision (16 vs 32 runs / drop factors) still pending.",
   "2026-12-09 11:50: S3 Day 4 (phase B fold-over 2: #7 seed 62 red 18.3s H3,H5,H7,H8 on; #8 seed 7 blue 22.2s H2,H4,H6,H11 on) ready, awaiting approval. Day 3 at ~19h: #5 2056 views skip 41.0% watch 8.3s; #6 2279 views skip 31.3% watch 13.5s. Phase-B size question (16 vs 32) still unanswered; continuing the approved 16-run plan.",
-  "2026-12-09: user approved S3 Day 4 (#7,#8) in session ('오늘 16:30분에 올려') — to post at 16:30 KST."
+  "2026-12-09: user approved S3 Day 4 (#7,#8) in session ('오늘 16:30분에 올려') — to post at 16:30 KST.",
+  "2026-12-09 17:43: S3 Day 4 (#7,#8) posted 16:31. followers 5. Day 3 m24 (~25.2h; 16:30 pull was a stale Windsor cache, re-pulled with explicit date range): #5 2056 views skip 41.0% watch 8.3s (48%); #6 2294 views skip 31.2% watch 13.5s (51%). Note: last_7dT query can return a ~5-6h-old cache; use date_from/date_to for m24."
  ],
  "drafts": [
   {
@@ -356,7 +357,18 @@
     "video": "media/s3_battle_05_blue.mp4",
     "cover": "media/s3_battle_05_cover.jpg",
     "media_id": "18134847739699955",
-    "posted_kst": "2026-12-08 16:34"
+    "posted_kst": "2026-12-08 16:34",
+    "m24": {
+     "views": 2056,
+     "reach": 1708,
+     "skip": 0.41,
+     "avg_watch_s": 8.315,
+     "likes": 2,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-09 17:43"
+    }
    },
    {
     "ep": 6,
@@ -380,7 +392,18 @@
     "video": "media/s3_battle_06_yellow.mp4",
     "cover": "media/s3_battle_06_cover.jpg",
     "media_id": "17966559390251260",
-    "posted_kst": "2026-12-08 16:34"
+    "posted_kst": "2026-12-08 16:34",
+    "m24": {
+     "views": 2294,
+     "reach": 1702,
+     "skip": 0.312,
+     "avg_watch_s": 13.501,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-09 17:43"
+    }
    },
    {
     "ep": 7,
@@ -443,6 +466,10 @@
    ],
    [
     "2026-12-08",
+    5
+   ],
+   [
+    "2026-12-09",
     5
    ]
   ]
