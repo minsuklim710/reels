@@ -161,7 +161,8 @@
   "2026-12-09: user approved S3 Day 4 (#7,#8) in session ('오늘 16:30분에 올려') — to post at 16:30 KST.",
   "2026-12-09 17:43: S3 Day 4 (#7,#8) posted 16:31. followers 5. Day 3 m24 (~25.2h; 16:30 pull was a stale Windsor cache, re-pulled with explicit date range): #5 2056 views skip 41.0% watch 8.3s (48%); #6 2294 views skip 31.2% watch 13.5s (51%). Note: last_7dT query can return a ~5-6h-old cache; use date_from/date_to for m24.",
   "2026-12-10 11:55: S3 Day 5 (phase B fold-over 3: #9 seed 36 yellow 14.1s H2,H5,H6,H8 on; #10 seed 22 red 26.0s H3,H4,H7,H11 on) ready, awaiting approval. followers 7. Day 4 at ~19h: #7 2100 views skip 31.5% watch 10.3s (56%); #8 2858 views skip 37.6% watch 10.5s (47%). Phase-B size question (16 vs 32) still unanswered; continuing the approved 16-run plan.",
-  "2026-12-10: user approved S3 Day 5 (#9,#10) in session ('승인할게') — to post at 16:30 KST."
+  "2026-12-10: user approved S3 Day 5 (#9,#10) in session ('승인할게') — to post at 16:30 KST.",
+  "2026-12-10 16:33: S3 Day 5 (#9,#10) posted 16:31/16:32 after user approval. followers 7 (+2). Day 4 m24 (~24h): #7 2102 views skip 31.5% watch 10.3s (56%); #8 2872 views skip 37.6% watch 10.5s (48%)."
  ],
  "drafts": [
   {
@@ -431,7 +432,18 @@
     "video": "media/s3_battle_07_red.mp4",
     "cover": "media/s3_battle_07_cover.jpg",
     "media_id": "18653501899034667",
-    "posted_kst": "2026-12-09 16:31"
+    "posted_kst": "2026-12-09 16:31",
+    "m24": {
+     "views": 2102,
+     "reach": 1637,
+     "skip": 0.315,
+     "avg_watch_s": 10.319,
+     "likes": 7,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-10 16:33"
+    }
    },
    {
     "ep": 8,
@@ -455,7 +467,18 @@
     "video": "media/s3_battle_08_blue.mp4",
     "cover": "media/s3_battle_08_cover.jpg",
     "media_id": "18024778091959939",
-    "posted_kst": "2026-12-09 16:31"
+    "posted_kst": "2026-12-09 16:31",
+    "m24": {
+     "views": 2872,
+     "reach": 2196,
+     "skip": 0.376,
+     "avg_watch_s": 10.549,
+     "likes": 5,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-10 16:33"
+    }
    },
    {
     "ep": 9,
@@ -523,6 +546,10 @@
    [
     "2026-12-09",
     5
+   ],
+   [
+    "2026-12-10",
+    7
    ]
   ]
  }
