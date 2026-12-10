@@ -475,9 +475,11 @@
     "winner": 2,
     "duration": 14.07,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #9. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_09_yellow.mp4",
-    "cover": "media/s3_battle_09_cover.jpg"
+    "cover": "media/s3_battle_09_cover.jpg",
+    "media_id": "18657022135025528",
+    "posted_kst": "2026-12-10 16:32"
    },
    {
     "ep": 10,
@@ -497,9 +499,11 @@
     "winner": 0,
     "duration": 26.03,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #10. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_10_red.mp4",
-    "cover": "media/s3_battle_10_cover.jpg"
+    "cover": "media/s3_battle_10_cover.jpg",
+    "media_id": "18113955863627817",
+    "posted_kst": "2026-12-10 16:32"
    }
   ],
   "post_time_kst": "16:30",
