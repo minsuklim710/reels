@@ -162,7 +162,8 @@
   "2026-12-09 17:43: S3 Day 4 (#7,#8) posted 16:31. followers 5. Day 3 m24 (~25.2h; 16:30 pull was a stale Windsor cache, re-pulled with explicit date range): #5 2056 views skip 41.0% watch 8.3s (48%); #6 2294 views skip 31.2% watch 13.5s (51%). Note: last_7dT query can return a ~5-6h-old cache; use date_from/date_to for m24.",
   "2026-12-10 11:55: S3 Day 5 (phase B fold-over 3: #9 seed 36 yellow 14.1s H2,H5,H6,H8 on; #10 seed 22 red 26.0s H3,H4,H7,H11 on) ready, awaiting approval. followers 7. Day 4 at ~19h: #7 2100 views skip 31.5% watch 10.3s (56%); #8 2858 views skip 37.6% watch 10.5s (47%). Phase-B size question (16 vs 32) still unanswered; continuing the approved 16-run plan.",
   "2026-12-10: user approved S3 Day 5 (#9,#10) in session ('승인할게') — to post at 16:30 KST.",
-  "2026-12-10 16:33: S3 Day 5 (#9,#10) posted 16:31/16:32 after user approval. followers 7 (+2). Day 4 m24 (~24h): #7 2102 views skip 31.5% watch 10.3s (56%); #8 2872 views skip 37.6% watch 10.5s (48%)."
+  "2026-12-10 16:33: S3 Day 5 (#9,#10) posted 16:31/16:32 after user approval. followers 7 (+2). Day 4 m24 (~24h): #7 2102 views skip 31.5% watch 10.3s (56%); #8 2872 views skip 37.6% watch 10.5s (48%).",
+  "2026-12-11 11:55: S3 Day 6 (phase B fold-over 4: #11 seed 55 blue 15.0s H3,H4,H5,H6 on; #12 seed 21 yellow 24.1s H2,H7,H8,H11 on) ready, awaiting approval. Day 5 at ~19h (cache): #9 1844 views skip 38.4% watch 9.0s (64%); #10 2231 views skip 28.8% watch 13.2s (51%)."
  ],
  "drafts": [
   {
@@ -186,7 +187,7 @@
   }
  ],
  "season3": {
-  "ep_next": 11,
+  "ep_next": 13,
   "used_seeds": [
    2,
    5,
@@ -197,7 +198,9 @@
    62,
    7,
    36,
-   22
+   22,
+   55,
+   21
   ],
   "episodes": [
    {
@@ -527,6 +530,50 @@
     "cover": "media/s3_battle_10_cover.jpg",
     "media_id": "18113955863627817",
     "posted_kst": "2026-12-10 16:32"
+   },
+   {
+    "ep": 11,
+    "day": 6,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": 1,
+     "H4_loop": 1,
+     "H5_short": 1,
+     "H6_rise": 1,
+     "H7_event": -1,
+     "H8_shape": -1,
+     "H11_tophook": -1
+    },
+    "seed": 55,
+    "winner": 1,
+    "duration": 14.97,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #11. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_11_blue.mp4",
+    "cover": "media/s3_battle_11_cover.jpg"
+   },
+   {
+    "ep": 12,
+    "day": 6,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": 1,
+     "H3_hook": -1,
+     "H4_loop": -1,
+     "H5_short": -1,
+     "H6_rise": -1,
+     "H7_event": 1,
+     "H8_shape": 1,
+     "H11_tophook": 1
+    },
+    "seed": 21,
+    "winner": 2,
+    "duration": 24.07,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #12. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_12_yellow.mp4",
+    "cover": "media/s3_battle_12_cover.jpg"
    }
   ],
   "post_time_kst": "16:30",
