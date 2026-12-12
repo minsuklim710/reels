@@ -190,7 +190,7 @@
   }
  ],
  "season3": {
-  "ep_next": 13,
+  "ep_next": 15,
   "used_seeds": [
    2,
    5,
@@ -203,7 +203,9 @@
    36,
    22,
    55,
-   21
+   21,
+   79,
+   54
   ],
   "episodes": [
    {
@@ -604,6 +606,50 @@
     "cover": "media/s3_battle_12_cover.jpg",
     "media_id": "18109897024993615",
     "posted_kst": "2026-12-11 16:31"
+   },
+   {
+    "ep": 13,
+    "day": 7,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": -1,
+     "H4_loop": -1,
+     "H5_short": 1,
+     "H6_rise": 1,
+     "H7_event": 1,
+     "H8_shape": -1,
+     "H11_tophook": 1
+    },
+    "seed": 79,
+    "winner": 0,
+    "duration": 19.1,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #13. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_13_red.mp4",
+    "cover": "media/s3_battle_13_cover.jpg"
+   },
+   {
+    "ep": 14,
+    "day": 7,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": 1,
+     "H3_hook": 1,
+     "H4_loop": 1,
+     "H5_short": -1,
+     "H6_rise": -1,
+     "H7_event": -1,
+     "H8_shape": 1,
+     "H11_tophook": -1
+    },
+    "seed": 54,
+    "winner": 1,
+    "duration": 22.7,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #14. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_14_blue.mp4",
+    "cover": "media/s3_battle_14_cover.jpg"
    }
   ],
   "post_time_kst": "16:30",
