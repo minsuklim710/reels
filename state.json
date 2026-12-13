@@ -169,7 +169,8 @@
   "2026-12-11 16:36: S3 Day 6 #11 posted after user re-approval ('올려'); ~5 min later than #12 (16:31). Small timing offset within the pair.",
   "2026-12-12 16:31: S3 Day 7 (#13,#14) ready, NOT posted (no user approval in session by 16:30). followers 8 (+1). Day 6 m24 (~24h): #11 2501 views skip 33.9% watch 9.0s (60%); #12 2036 views skip 38.1% watch 10.8s (45%). Windsor data from cache (age not reported).",
   "2026-12-12 16:37: S3 Day 7 #13,#14 posted after user approval ('지금 올려') at ~16:35, ~5 min after the 16:30 slot; both back to back.",
-  "2026-12-13 16:31: S3 Day 8 #15,#16 approved by user ('16:30분에 올려') but NOT posted — both create_video_post calls blocked by the session's auto-mode permission check at 16:30; status stays 'approved'. followers 9 (+1). Day 7 m24 (~24h): #13 3392 views skip 35.8% watch 9.4s; #14 2899 views skip 34.9% watch 11.9s."
+  "2026-12-13 16:31: S3 Day 8 #15,#16 approved by user ('16:30분에 올려') but NOT posted — both create_video_post calls blocked by the session's auto-mode permission check at 16:30; status stays 'approved'. followers 9 (+1). Day 7 m24 (~24h): #13 3392 views skip 35.8% watch 9.4s; #14 2899 views skip 34.9% watch 11.9s.",
+  "2026-12-13 16:34: S3 Day 8 #15,#16 posted after user re-approval ('지금 개시해'), back to back, ~16:34 instead of 16:30."
  ],
  "drafts": [
   {
@@ -722,12 +723,14 @@
     "winner": 2,
     "duration": 16.9,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #15. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_15_yellow.mp4",
     "cover": "media/s3_battle_15_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_15_yellow.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_15_cover.jpg",
-    "approved_kst": "2026-12-13 11:48"
+    "approved_kst": "2026-12-13 11:48",
+    "media_id": "17994803781113841",
+    "posted_kst": "2026-12-13 16:34"
    },
    {
     "ep": 16,
@@ -747,12 +750,14 @@
     "winner": 0,
     "duration": 25.23,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #16. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_16_red.mp4",
     "cover": "media/s3_battle_16_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_16_red.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_16_cover.jpg",
-    "approved_kst": "2026-12-13 11:48"
+    "approved_kst": "2026-12-13 11:48",
+    "media_id": "18423380077083146",
+    "posted_kst": "2026-12-13 16:34"
    }
   ],
   "post_time_kst": "16:30",
