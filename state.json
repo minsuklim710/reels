@@ -192,7 +192,7 @@
   }
  ],
  "season3": {
-  "ep_next": 15,
+  "ep_next": 17,
   "used_seeds": [
    2,
    5,
@@ -207,7 +207,9 @@
    55,
    21,
    79,
-   54
+   54,
+   189,
+   9
   ],
   "episodes": [
    {
@@ -678,6 +680,54 @@
     "cover": "media/s3_battle_14_cover.jpg",
     "media_id": "18012196640787110",
     "posted_kst": "2026-12-12 16:37"
+   },
+   {
+    "ep": 15,
+    "day": 8,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": 1,
+     "H3_hook": 1,
+     "H4_loop": 1,
+     "H5_short": 1,
+     "H6_rise": 1,
+     "H7_event": 1,
+     "H8_shape": 1,
+     "H11_tophook": 1
+    },
+    "seed": 189,
+    "winner": 2,
+    "duration": 16.9,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #15. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_15_yellow.mp4",
+    "cover": "media/s3_battle_15_cover.jpg",
+    "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_15_yellow.mp4",
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_15_cover.jpg"
+   },
+   {
+    "ep": 16,
+    "day": 8,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": -1,
+     "H4_loop": -1,
+     "H5_short": -1,
+     "H6_rise": -1,
+     "H7_event": -1,
+     "H8_shape": -1,
+     "H11_tophook": -1
+    },
+    "seed": 9,
+    "winner": 0,
+    "duration": 25.23,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #16. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_16_red.mp4",
+    "cover": "media/s3_battle_16_cover.jpg",
+    "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_16_red.mp4",
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_16_cover.jpg"
    }
   ],
   "post_time_kst": "16:30",
