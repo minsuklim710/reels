@@ -170,7 +170,8 @@
   "2026-12-12 16:31: S3 Day 7 (#13,#14) ready, NOT posted (no user approval in session by 16:30). followers 8 (+1). Day 6 m24 (~24h): #11 2501 views skip 33.9% watch 9.0s (60%); #12 2036 views skip 38.1% watch 10.8s (45%). Windsor data from cache (age not reported).",
   "2026-12-12 16:37: S3 Day 7 #13,#14 posted after user approval ('지금 올려') at ~16:35, ~5 min after the 16:30 slot; both back to back.",
   "2026-12-13 16:31: S3 Day 8 #15,#16 approved by user ('16:30분에 올려') but NOT posted — both create_video_post calls blocked by the session's auto-mode permission check at 16:30; status stays 'approved'. followers 9 (+1). Day 7 m24 (~24h): #13 3392 views skip 35.8% watch 9.4s; #14 2899 views skip 34.9% watch 11.9s.",
-  "2026-12-13 16:34: S3 Day 8 #15,#16 posted after user re-approval ('지금 개시해'), back to back, ~16:34 instead of 16:30."
+  "2026-12-13 16:34: S3 Day 8 #15,#16 posted after user re-approval ('지금 개시해'), back to back, ~16:34 instead of 16:30.",
+  "2026-12-14 11:50: S3 Day 9 #17 (H2,H4,H5,H7 on) #18 (H3,H6,H8,H11 on) produced, ready, awaiting approval. Frames checked: loop last frame = frame 0 on #17, cover no result, hooks no overlap."
  ],
  "drafts": [
   {
@@ -194,7 +195,7 @@
   }
  ],
  "season3": {
-  "ep_next": 17,
+  "ep_next": 19,
   "used_seeds": [
    2,
    5,
@@ -211,7 +212,9 @@
    79,
    54,
    189,
-   9
+   9,
+   985,
+   41
   ],
   "episodes": [
    {
@@ -758,6 +761,54 @@
     "approved_kst": "2026-12-13 11:48",
     "media_id": "18423380077083146",
     "posted_kst": "2026-12-13 16:34"
+   },
+   {
+    "ep": 17,
+    "day": 9,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": 1,
+     "H3_hook": -1,
+     "H4_loop": 1,
+     "H5_short": 1,
+     "H6_rise": -1,
+     "H7_event": 1,
+     "H8_shape": -1,
+     "H11_tophook": -1
+    },
+    "seed": 985,
+    "winner": 1,
+    "duration": 16.73,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #17. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_17_blue.mp4",
+    "cover": "media/s3_battle_17_cover.jpg",
+    "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_17_blue.mp4",
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_17_cover.jpg"
+   },
+   {
+    "ep": 18,
+    "day": 9,
+    "phase": "B",
+    "factors": {
+     "H2_preroll": -1,
+     "H3_hook": 1,
+     "H4_loop": -1,
+     "H5_short": -1,
+     "H6_rise": 1,
+     "H7_event": -1,
+     "H8_shape": 1,
+     "H11_tophook": 1
+    },
+    "seed": 41,
+    "winner": 2,
+    "duration": 26.57,
+    "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #18. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
+    "status": "ready",
+    "video": "media/s3_battle_18_yellow.mp4",
+    "cover": "media/s3_battle_18_cover.jpg",
+    "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_18_yellow.mp4",
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_18_cover.jpg"
    }
   ],
   "post_time_kst": "16:30",
