@@ -173,7 +173,8 @@
   "2026-12-13 16:34: S3 Day 8 #15,#16 posted after user re-approval ('지금 개시해'), back to back, ~16:34 instead of 16:30.",
   "2026-12-14 11:50: S3 Day 9 #17 (H2,H4,H5,H7 on) #18 (H3,H6,H8,H11 on) produced, ready, awaiting approval. Frames checked: loop last frame = frame 0 on #17, cover no result, hooks no overlap.",
   "2026-12-14 16:31: S3 Day 9 #17,#18 ready, NOT posted (no user approval in session by 16:30). followers 9 (+0). Day 8 m24 (~24h): #15 all-ON 1906 views skip 41.4% watch 9.1s; #16 all-OFF 2540 views skip 31.7% watch 12.4s. Windsor data from cache (age not reported).",
-  "2026-12-14: S3 Day 9 #17,#18 approved by user ('올려') after the 16:30 slot; scheduled to post 2026-12-15 16:30 KST."
+  "2026-12-14: S3 Day 9 #17,#18 approved by user ('올려') after the 16:30 slot; scheduled to post 2026-12-15 16:30 KST.",
+  "2026-12-14 16:33: S3 Day 9 #17,#18 posted after user ('지금 올려'), back to back, ~16:33 instead of 16:30. Tomorrow-16:30 post reminder cancelled."
  ],
  "drafts": [
   {
@@ -804,12 +805,14 @@
     "winner": 1,
     "duration": 16.73,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #17. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_17_blue.mp4",
     "cover": "media/s3_battle_17_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_17_blue.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_17_cover.jpg",
-    "approved_kst": "2026-12-14 (user: 올려, after 16:30 slot)"
+    "approved_kst": "2026-12-14 (user: 올려, after 16:30 slot)",
+    "media_id": "18131075675284278",
+    "posted_kst": "2026-12-14 16:33"
    },
    {
     "ep": 18,
@@ -829,12 +832,14 @@
     "winner": 2,
     "duration": 26.57,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #18. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_18_yellow.mp4",
     "cover": "media/s3_battle_18_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_18_yellow.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_18_cover.jpg",
-    "approved_kst": "2026-12-14 (user: 올려, after 16:30 slot)"
+    "approved_kst": "2026-12-14 (user: 올려, after 16:30 slot)",
+    "media_id": "18138762931671959",
+    "posted_kst": "2026-12-14 16:33"
    }
   ],
   "post_time_kst": "16:30",
