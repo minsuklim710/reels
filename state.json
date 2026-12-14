@@ -171,7 +171,8 @@
   "2026-12-12 16:37: S3 Day 7 #13,#14 posted after user approval ('지금 올려') at ~16:35, ~5 min after the 16:30 slot; both back to back.",
   "2026-12-13 16:31: S3 Day 8 #15,#16 approved by user ('16:30분에 올려') but NOT posted — both create_video_post calls blocked by the session's auto-mode permission check at 16:30; status stays 'approved'. followers 9 (+1). Day 7 m24 (~24h): #13 3392 views skip 35.8% watch 9.4s; #14 2899 views skip 34.9% watch 11.9s.",
   "2026-12-13 16:34: S3 Day 8 #15,#16 posted after user re-approval ('지금 개시해'), back to back, ~16:34 instead of 16:30.",
-  "2026-12-14 11:50: S3 Day 9 #17 (H2,H4,H5,H7 on) #18 (H3,H6,H8,H11 on) produced, ready, awaiting approval. Frames checked: loop last frame = frame 0 on #17, cover no result, hooks no overlap."
+  "2026-12-14 11:50: S3 Day 9 #17 (H2,H4,H5,H7 on) #18 (H3,H6,H8,H11 on) produced, ready, awaiting approval. Frames checked: loop last frame = frame 0 on #17, cover no result, hooks no overlap.",
+  "2026-12-14 16:31: S3 Day 9 #17,#18 ready, NOT posted (no user approval in session by 16:30). followers 9 (+0). Day 8 m24 (~24h): #15 all-ON 1906 views skip 41.4% watch 9.1s; #16 all-OFF 2540 views skip 31.7% watch 12.4s. Windsor data from cache (age not reported)."
  ],
  "drafts": [
   {
@@ -733,7 +734,18 @@
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_15_cover.jpg",
     "approved_kst": "2026-12-13 11:48",
     "media_id": "17994803781113841",
-    "posted_kst": "2026-12-13 16:34"
+    "posted_kst": "2026-12-13 16:34",
+    "m24": {
+     "views": 1906,
+     "reach": 1487,
+     "skip": 0.414,
+     "avg_watch_s": 9.103,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-14 16:31"
+    }
    },
    {
     "ep": 16,
@@ -760,7 +772,18 @@
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_16_cover.jpg",
     "approved_kst": "2026-12-13 11:48",
     "media_id": "18423380077083146",
-    "posted_kst": "2026-12-13 16:34"
+    "posted_kst": "2026-12-13 16:34",
+    "m24": {
+     "views": 2540,
+     "reach": 2017,
+     "skip": 0.317,
+     "avg_watch_s": 12.441,
+     "likes": 7,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-14 16:31"
+    }
    },
    {
     "ep": 17,
@@ -843,6 +866,10 @@
    ],
    [
     "2026-12-13",
+    9
+   ],
+   [
+    "2026-12-14",
     9
    ]
   ]
