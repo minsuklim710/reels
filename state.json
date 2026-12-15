@@ -176,7 +176,8 @@
   "2026-12-14: S3 Day 9 #17,#18 approved by user ('올려') after the 16:30 slot; scheduled to post 2026-12-15 16:30 KST.",
   "2026-12-14 16:33: S3 Day 9 #17,#18 posted after user ('지금 올려'), back to back, ~16:33 instead of 16:30. Tomorrow-16:30 post reminder cancelled.",
   "2026-12-15 11:55: S3 Day 10 #19 (H4,H5,H8,H11 on) #20 (H2,H3,H6,H7 on) produced, ready, awaiting approval. Frames checked: #19 last frame = frame 0 (loop), #20 wipe at ~9.3s, covers no result, no text overlap. Day 9 #17/#18 not yet at 24h.",
-  "2026-12-15: S3 Day 10 #19,#20 approved by user ('승인') before 16:30; post at 2026-12-15 16:30 KST."
+  "2026-12-15: S3 Day 10 #19,#20 approved by user ('승인') before 16:30; post at 2026-12-15 16:30 KST.",
+  "2026-12-15 16:32: S3 Day 10 #19,#20 posted back to back (approved in session)."
  ],
  "drafts": [
   {
@@ -863,11 +864,13 @@
     "winner": 0,
     "duration": 14.87,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #19. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_19_red.mp4",
     "cover": "media/s3_battle_19_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_19_red.mp4",
-    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_19_cover.jpg"
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_19_cover.jpg",
+    "media_id": "18125514976996297",
+    "posted_kst": "2026-12-15 16:32"
    },
    {
     "ep": 20,
@@ -887,11 +890,13 @@
     "winner": 1,
     "duration": 25.03,
     "caption": "Every tile you touch is yours. Who fills the most? 🔴🔵🟡\n⚔️ Season 3 · Battle #20. Pick your ball before it starts.\n\n#physicssimulation #satisfying #simulation #oddlysatisfying #neon",
-    "status": "approved",
+    "status": "posted",
     "video": "media/s3_battle_20_blue.mp4",
     "cover": "media/s3_battle_20_cover.jpg",
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_20_blue.mp4",
-    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_20_cover.jpg"
+    "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_20_cover.jpg",
+    "media_id": "18104780201654433",
+    "posted_kst": "2026-12-15 16:32"
    }
   ],
   "post_time_kst": "16:30",
