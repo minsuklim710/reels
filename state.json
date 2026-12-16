@@ -179,7 +179,8 @@
   "2026-12-15: S3 Day 10 #19,#20 approved by user ('승인') before 16:30; post at 2026-12-15 16:30 KST.",
   "2026-12-15 16:32: S3 Day 10 #19,#20 posted back to back (approved in session).",
   "2026-12-15 16:33: S3 Day 10 #19,#20 posted 16:31-16:32. followers 9 (+0, 3rd day). Day 9 m24 (~24h): #17 (H2,H4,H5,H7 on) 261 views reach 194 skip 51.0% watch 8.0s - distribution anomaly (10x below others); #18 (H3,H6,H8,H11 on) 2808 views skip 29.1% watch 13.3s. Windsor cache, today posts already visible (fresh).",
-  "2026-12-16 11:45: S3 D=11 not produced (phase B needs Day 10 m24 at 16:30 + user confirmation of best combo). Interim n=14: H2 preroll skip +8.6pt/watch -1.92s, H5 short watch -3.23s/skip +5.9pt (both robust w/o #17); H3 hook -3.3pt skip but -1.1pt w/o #17 (fragile); views effects driven by #17 anomaly. followers 9 (flat since 12-13)."
+  "2026-12-16 11:45: S3 D=11 not produced (phase B needs Day 10 m24 at 16:30 + user confirmation of best combo). Interim n=14: H2 preroll skip +8.6pt/watch -1.92s, H5 short watch -3.23s/skip +5.9pt (both robust w/o #17); H3 hook -3.3pt skip but -1.1pt w/o #17 (fragile); views effects driven by #17 anomaly. followers 9 (flat since 12-13).",
+  "2026-12-16 16:31: followers 9 (+0, 4th day). Day 10 m24: #19 (H4,H5,H8,H11 on) 2777 views skip 41.7% watch 7.7s likes 1; #20 (H2,H3,H6,H7 on) 1987 views skip 35.7% watch 11.7s. Phase B 16/16 complete; final analysis sent, awaiting user confirmation of C1 combination. No post today."
  ],
  "drafts": [
   {
@@ -895,7 +896,18 @@
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_19_red.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_19_cover.jpg",
     "media_id": "18125514976996297",
-    "posted_kst": "2026-12-15 16:32"
+    "posted_kst": "2026-12-15 16:32",
+    "m24": {
+     "views": 2777,
+     "reach": 2181,
+     "skip": 0.417,
+     "avg_watch_s": 7.699,
+     "likes": 1,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-16 16:31"
+    }
    },
    {
     "ep": 20,
@@ -921,7 +933,18 @@
     "video_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_20_blue.mp4",
     "cover_url": "https://raw.githubusercontent.com/minsuklim710/reels/main/media/s3_battle_20_cover.jpg",
     "media_id": "18104780201654433",
-    "posted_kst": "2026-12-15 16:32"
+    "posted_kst": "2026-12-15 16:32",
+    "m24": {
+     "views": 1987,
+     "reach": 1591,
+     "skip": 0.357,
+     "avg_watch_s": 11.746,
+     "likes": 4,
+     "comments": 0,
+     "shares": 0,
+     "saves": 0,
+     "measured_kst": "2026-12-16 16:31"
+    }
    }
   ],
   "post_time_kst": "16:30",
@@ -964,6 +987,10 @@
    ],
    [
     "2026-12-15",
+    9
+   ],
+   [
+    "2026-12-16",
     9
    ]
   ]
