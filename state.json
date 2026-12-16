@@ -178,7 +178,8 @@
   "2026-12-15 11:55: S3 Day 10 #19 (H4,H5,H8,H11 on) #20 (H2,H3,H6,H7 on) produced, ready, awaiting approval. Frames checked: #19 last frame = frame 0 (loop), #20 wipe at ~9.3s, covers no result, no text overlap. Day 9 #17/#18 not yet at 24h.",
   "2026-12-15: S3 Day 10 #19,#20 approved by user ('승인') before 16:30; post at 2026-12-15 16:30 KST.",
   "2026-12-15 16:32: S3 Day 10 #19,#20 posted back to back (approved in session).",
-  "2026-12-15 16:33: S3 Day 10 #19,#20 posted 16:31-16:32. followers 9 (+0, 3rd day). Day 9 m24 (~24h): #17 (H2,H4,H5,H7 on) 261 views reach 194 skip 51.0% watch 8.0s - distribution anomaly (10x below others); #18 (H3,H6,H8,H11 on) 2808 views skip 29.1% watch 13.3s. Windsor cache, today posts already visible (fresh)."
+  "2026-12-15 16:33: S3 Day 10 #19,#20 posted 16:31-16:32. followers 9 (+0, 3rd day). Day 9 m24 (~24h): #17 (H2,H4,H5,H7 on) 261 views reach 194 skip 51.0% watch 8.0s - distribution anomaly (10x below others); #18 (H3,H6,H8,H11 on) 2808 views skip 29.1% watch 13.3s. Windsor cache, today posts already visible (fresh).",
+  "2026-12-16 11:45: S3 D=11 not produced (phase B needs Day 10 m24 at 16:30 + user confirmation of best combo). Interim n=14: H2 preroll skip +8.6pt/watch -1.92s, H5 short watch -3.23s/skip +5.9pt (both robust w/o #17); H3 hook -3.3pt skip but -1.1pt w/o #17 (fragile); views effects driven by #17 anomaly. followers 9 (flat since 12-13)."
  ],
  "drafts": [
   {
