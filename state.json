@@ -184,7 +184,8 @@
     "2026-12-17 11:45: S3 D=11 not produced again (no user confirmation of C1 combination yet). Re-sent final phase B analysis. Proposal: H3_hook ON, all others OFF (--best '{\"H3_hook\":1}'). Robustness w/o #17: H3 skip -1.8pt only (fragile); H11 views x1.41 -> x1.08 (anomaly-driven, rejected); H2/H5 harmful robustly. followers 9 (last log 12-16).",
     "2026-12-17 16:31: followers 10 (+1, first gain since 12-13, no new post since 12-15). No post today (C1 combination unconfirmed). No episodes in 22-26h window.",
     "2026-12-18 11:45: S3 D=11 not produced (3rd hold day, C1 combination still unconfirmed). Re-sent proposal H3 ON only, alt all-OFF. New flag: lab_plan H9/H10 base rate 0.05/day is wrong - S3 observed ~0.58/day (3->10 in 11 days; ~0.4/day last 5); proposed threshold >=6 in 5 days (Poisson p~0.04 at 0.5/day), awaiting user. followers 10 (last log 12-17).",
-    "2026-12-18 16:31: followers 10 (+0). No post (C1 combination + follower threshold unconfirmed, 3rd hold day). No episodes in 22-26h window."
+    "2026-12-18 16:31: followers 10 (+0). No post (C1 combination + follower threshold unconfirmed, 3rd hold day). No episodes in 22-26h window.",
+    "2026-12-19 11:45: S3 D=11 not produced (4th hold day, C1 combination + follower threshold still unconfirmed). Re-sent proposal H3 ON only (weak: -3.6pt ~1.3 SE; alt all-OFF), threshold >=6/5 days. Flag: 4-day posting gap now confounds phase C. followers 10 (last log 12-18)."
   ],
   "drafts": [
     {
