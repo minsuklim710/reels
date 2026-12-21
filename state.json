@@ -188,7 +188,8 @@
     "2026-12-19 11:45: S3 D=11 not produced (4th hold day, C1 combination + follower threshold still unconfirmed). Re-sent proposal H3 ON only (weak: -3.6pt ~1.3 SE; alt all-OFF), threshold >=6/5 days. Flag: 4-day posting gap now confounds phase C. followers 10 (last log 12-18).",
     "2026-12-19 16:31: followers 9 (-1). No post (C1 combination + follower threshold unconfirmed, 4th hold day). No episodes in 22-26h window.",
     "2026-12-20 11:41: S3 D=11 not produced (5th hold day, C1 combination + follower threshold still unconfirmed). Re-sent proposal H3 ON only (alt all-OFF), threshold >=6/5 days; added option to end lab after phase B. followers 9 (last log 12-19).",
-    "2026-12-20 16:31: followers 9 (+0). No post (C1 combination + follower threshold unconfirmed, 5th hold day). No episodes in 22-26h window."
+    "2026-12-20 16:31: followers 9 (+0). No post (C1 combination + follower threshold unconfirmed, 5th hold day). No episodes in 22-26h window.",
+    "2026-12-21 11:41: S3 D=11 not produced (6th hold day, C1 combination + follower threshold still unconfirmed). Re-sent proposal H3 ON only (alt all-OFF / end lab after phase B), threshold >=6/5 days. Posting gap now 6 days. followers 9 (last log 12-20)."
   ],
   "drafts": [
     {
