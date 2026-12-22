@@ -191,7 +191,8 @@
     "2026-12-20 16:31: followers 9 (+0). No post (C1 combination + follower threshold unconfirmed, 5th hold day). No episodes in 22-26h window.",
     "2026-12-21 11:41: S3 D=11 not produced (6th hold day, C1 combination + follower threshold still unconfirmed). Re-sent proposal H3 ON only (alt all-OFF / end lab after phase B), threshold >=6/5 days. Posting gap now 6 days. followers 9 (last log 12-20).",
     "2026-12-21 16:30: followers 9 (+0). No post (C1 combination + follower threshold unconfirmed, 6th hold day). No episodes in 22-26h window.",
-    "2026-12-22 11:41: S3 D=11 not produced (7th hold day, C1 combination + follower threshold still unconfirmed). Re-sent options 1=H3 ON only, 2=all OFF, 3=end lab after phase B; threshold >=6/5 days. Posting gap 7 days confounds phase C. followers 9 (last log 12-21)."
+    "2026-12-22 11:41: S3 D=11 not produced (7th hold day, C1 combination + follower threshold still unconfirmed). Re-sent options 1=H3 ON only, 2=all OFF, 3=end lab after phase B; threshold >=6/5 days. Posting gap 7 days confounds phase C. followers 9 (last log 12-21).",
+    "2026-12-22 16:31: followers 9 (+0). No post (C1 combination + follower threshold unconfirmed, 7th hold day). No episodes in 22-26h window."
   ],
   "drafts": [
     {
@@ -1022,6 +1023,10 @@
       ],
       [
         "2026-12-21",
+        9
+      ],
+      [
+        "2026-12-22",
         9
       ]
     ]
